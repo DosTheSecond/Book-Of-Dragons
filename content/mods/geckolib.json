@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "8BmcQJ2H",
       "slug": "geckolib",
-      "versionId": "fTQxFFMT",
-      "versionNumber": "4.9.5",
-      "filename": "geckolib-neoforge-1.21.1-4.9.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/fTQxFFMT/geckolib-neoforge-1.21.1-4.9.5.jar",
-      "sha1": "2fb214ad87ef129d260232f6786716b85e438d58",
-      "sha512": "1b49b43881834e6b048cfabf5464784dc381b20744c6a205702bd26f1b56b0f8efd44bc0fedd7ef2e4e3b32376df9eaf7142d3936b43cd5b7376e2fd9f865447",
-      "fileSize": 638963
+      "versionId": "gFmrC8Ru",
+      "versionNumber": "4.8.4",
+      "filename": "geckolib-neoforge-1.21.1-4.8.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/gFmrC8Ru/geckolib-neoforge-1.21.1-4.8.4.jar",
+      "sha1": "eb854c8ec53ef922a5f3877a1aa4c1ce1352e0ce",
+      "sha512": "340d96149a04c57c09485f5b1c69e7f8ec3b68223c618e38b7d84c58f4280dcba3d0e9480b8fc79735d9ef5fd7da5fc8f3081d575bf4bbcd2c44b6dcf21d98c0",
+      "fileSize": 622582
     }
   },
   "dependents": [

@@ -26,7 +26,7 @@
     },
     {
       "path": "content/mods/architectury-api.json",
-      "sha1": "7ed446daad4c1b80978420e45e2fbc9486968010"
+      "sha1": "f9fe525aeb7e613f9be1e1512806e04cbd54d350"
     },
     {
       "path": "content/mods/artifacts-crafting.json",
@@ -101,6 +101,10 @@
       "sha1": "aa9c06876d8fe3a97773cfa3dca929df06c11c32"
     },
     {
+      "path": "content/mods/curios.json",
+      "sha1": "5c63344828e15bb1f9c1cbe8ce303657d6986713"
+    },
+    {
       "path": "content/mods/declutterui.json",
       "sha1": "0efb4616220a221861aa979eb44e348e07a995f7"
     },
@@ -158,7 +162,7 @@
     },
     {
       "path": "content/mods/geckolib.json",
-      "sha1": "45859db730d8f7beb16ed0e4758224c1744ef86c"
+      "sha1": "66c483d658078506addedc5afb2839c51a49b0c7"
     },
     {
       "path": "content/mods/grounded.json",
@@ -254,7 +258,7 @@
     },
     {
       "path": "content/mods/no-mans-land.json",
-      "sha1": "4d731507a7141245609926befc036f2c8a3a013d"
+      "sha1": "03ebabdc4324b4051a787a74d2fcc3ef03b51025"
     },
     {
       "path": "content/mods/puzzles-lib.json",
@@ -281,12 +285,16 @@
       "sha1": "ecfa97d20f4d5e6e85c16df04fc4cc1843af8756"
     },
     {
+      "path": "content/mods/shatterbyte-lib.json",
+      "sha1": "bcce04d2a3bac1b5315ffa2ab8ce37bc4171195a"
+    },
+    {
       "path": "content/mods/simple-voice-chat.json",
       "sha1": "8f2ca708052582469827110f0af083d8f60cfc74"
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "5f8a89d9d794ce77ff3e0db75540a99bdc855e90"
+      "sha1": "1009fa787c13088184f4e697d20bb579cbb396d2"
     },
     {
       "path": "content/mods/sound-physics-remastered.json",
@@ -319,10 +327,6 @@
     {
       "path": "content/mods/xaeros-minimap.json",
       "sha1": "1b13e2f1961c715ee8498afa8bebe6319ea4cbef"
-    },
-    {
-      "path": "content/mods/xaeros-world-map.json",
-      "sha1": "603ecaa569cab21eba444970147177137de4ddcf"
     },
     {
       "path": "content/mods/yacl.json",
