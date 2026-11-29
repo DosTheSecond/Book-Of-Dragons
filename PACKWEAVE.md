@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 63 mods (20 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 62 mods (18 dependencies), 1 shader
 
 ## Contents
 
@@ -28,7 +28,6 @@
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
 - [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
 - [Cursors Extended](https://modrinth.com/project/minecraft-cursor) `3.11.3+1.21.1`
-- [DeclutterUI](https://modrinth.com/project/declutterui) `1.0.4`
 - [Dynamic FPS](https://modrinth.com/project/dynamic-fps) `3.11.4`
 - [e4mc](https://modrinth.com/project/e4mc) `6.2.3-neoforge`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
@@ -45,11 +44,11 @@
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
 - [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
 - [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.64.0.455`
+- [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
 - [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.11+1.21.1`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
 - [ModernFix](https://modrinth.com/project/modernfix) `5.28.0+mc1.21.1`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
-- [New World](https://modrinth.com/project/new-world-mod) `0.3.2`
 - [Nirvana](https://www.curseforge.com/projects/1278909) `Neoforge 2.0.11`
 - [No Chat Reports](https://modrinth.com/project/no-chat-reports) `NeoForge-1.21.1-v2.9.1`
 - [No Friendly Fire (Updated)](https://modrinth.com/project/no-friendly-fire) `1.1`
