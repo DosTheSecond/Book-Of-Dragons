@@ -57,6 +57,10 @@
       "sha1": "ce1ba704e4f7b73511a9d514571ab7edf4a82a24"
     },
     {
+      "path": "content/mods/book-of-dragons-berks-forge.json",
+      "sha1": "a04bd2c00e6594e13aa927e74bf5579412b5d2f8"
+    },
+    {
       "path": "content/mods/book-of-dragons.json",
       "sha1": "b59ddd919f025ae2d86204fa84322493495e9e71"
     },
@@ -187,6 +191,10 @@
     {
       "path": "content/mods/jei.json",
       "sha1": "1fee096cd262117f02cbe68b8128cde5af2f19c4"
+    },
+    {
+      "path": "content/mods/kambrik.json",
+      "sha1": "2a88d733cb4c723938246c0420f45a208a26bef5"
     },
     {
       "path": "content/mods/kotlin-for-forge.json",

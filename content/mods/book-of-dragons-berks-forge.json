@@ -1,0 +1,22 @@
+{
+  "name": "Book of Dragons: Berk's Forge",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1769733",
+      "slug": "book-of-dragons-berks-forge",
+      "versionId": "9347702",
+      "versionNumber": "berksforge-1.0.0.jar",
+      "filename": "berksforge-1.0.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9347/702/berksforge-1.0.0.jar",
+      "sha1": "e1352bf336a1bc48b8b56f6229e8455718790d13",
+      "fileSize": 83257
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

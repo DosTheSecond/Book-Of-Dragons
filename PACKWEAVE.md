@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 62 mods (18 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 64 mods (18 dependencies), 1 shader
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Big Water](https://modrinth.com/project/big-water) `1.2.0-neoforge+mc1.21.1`
 - [Boatload](https://modrinth.com/project/boatload) `6.0.2`
 - [Book of Dragons](https://modrinth.com/project/book-of-dragons) `1.4.2-1.21.1`
+- [Book of Dragons: Berk's Forge](https://www.curseforge.com/projects/1769733) `berksforge-1.0.0.jar`
 - [Bountiful](https://modrinth.com/project/bountiful) `8.0.0-beta.2`
 - [Bountiful Fares](https://modrinth.com/project/bountiful-fares) `3.0.13`
 - [Bountiful Pears](https://modrinth.com/project/bountiful-pears) `1.0.1`
@@ -44,6 +45,7 @@
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
 - [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
 - [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.64.0.455`
+- [Kambrik](https://modrinth.com/project/kambrik) `8.0.0-beta.2`
 - [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
 - [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.11+1.21.1`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
