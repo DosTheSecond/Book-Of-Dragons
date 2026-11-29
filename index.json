@@ -1,0 +1,148 @@
+{
+  "files": [
+    {
+      "path": "content/mods/3dskinlayers.json",
+      "sha1": "945d928ff3545705ec1a732c0635472117c002f0"
+    },
+    {
+      "path": "content/mods/appleskin.json",
+      "sha1": "0d7464a310020b7a0ce306927a2f66e63abf2d6b"
+    },
+    {
+      "path": "content/mods/biolith.json",
+      "sha1": "2d52ed63e9e07c9881a61ee356ff5ae58d3aa010"
+    },
+    {
+      "path": "content/mods/book-of-dragons.json",
+      "sha1": "b59ddd919f025ae2d86204fa84322493495e9e71"
+    },
+    {
+      "path": "content/mods/bountiful-fares.json",
+      "sha1": "7887dc5855de945062e98b14322671a8e4e28bca"
+    },
+    {
+      "path": "content/mods/bountiful-pears.json",
+      "sha1": "78a315f31aad9a0a8328bc2eff0aaf6f92c73bd8"
+    },
+    {
+      "path": "content/mods/bountiful.json",
+      "sha1": "0e2fc96119fb4237a22643b96317b9e8344cacae"
+    },
+    {
+      "path": "content/mods/connector.json",
+      "sha1": "99f36488ce7363d8d1e3b548109ca8ab425feda1"
+    },
+    {
+      "path": "content/mods/dynamic-fps.json",
+      "sha1": "0cb4b3b3268f643b02809d189f288d75386f3c2f"
+    },
+    {
+      "path": "content/mods/emi.json",
+      "sha1": "259f966d71f5133c24022fdadb48906ee84955aa"
+    },
+    {
+      "path": "content/mods/entity-model-features.json",
+      "sha1": "013fd0fddfc6b84d61dc5c9766bee2d0e34bc6ad"
+    },
+    {
+      "path": "content/mods/entityculling.json",
+      "sha1": "1e7d35f6672076a2a4b58ad419f8fb0d548c43e1"
+    },
+    {
+      "path": "content/mods/entitytexturefeatures.json",
+      "sha1": "26db7c1a2ce87fbce919e0c7a5748974a0965745"
+    },
+    {
+      "path": "content/mods/exposure-polaroid.json",
+      "sha1": "ee3c6592011a23ca34bf434c528e2da3333ac1e7"
+    },
+    {
+      "path": "content/mods/exposure.json",
+      "sha1": "f3c28f34dfb9020a9c6b919e84dbdf46bdd24c37"
+    },
+    {
+      "path": "content/mods/fauna-engine.json",
+      "sha1": "4806150a4c3d8d07941b403e24cac8b6df4129b1"
+    },
+    {
+      "path": "content/mods/ferrite-core.json",
+      "sha1": "29f87c9a4280abe96b7c7266488d2d4cf323be15"
+    },
+    {
+      "path": "content/mods/forgified-fabric-api.json",
+      "sha1": "9ac02fa10a2febdc25028de15ae8d9952304309b"
+    },
+    {
+      "path": "content/mods/immediatelyfast.json",
+      "sha1": "75fd9033066564b102e8076c9b7b347c0d1ee7ad"
+    },
+    {
+      "path": "content/mods/iris.json",
+      "sha1": "5eccc45bf3e2acd46b3d69f91eae94eedf832c50"
+    },
+    {
+      "path": "content/mods/jade.json",
+      "sha1": "71a09e1c1e6a3436a1fdb40bfe446d06fc35a0cc"
+    },
+    {
+      "path": "content/mods/jei.json",
+      "sha1": "1fee096cd262117f02cbe68b8128cde5af2f19c4"
+    },
+    {
+      "path": "content/mods/lambdynamiclights.json",
+      "sha1": "cec10ce7221dbac2be6a9ce0283fdb8f1c103d4f"
+    },
+    {
+      "path": "content/mods/lithium.json",
+      "sha1": "51309bafcbab940efe3f2100171a6f673f901d90"
+    },
+    {
+      "path": "content/mods/mezzconfig.json",
+      "sha1": "fb58b0741eef006a3ad14d138fbd271bdc04046c"
+    },
+    {
+      "path": "content/mods/mouse-tweaks.json",
+      "sha1": "9f6e2f2f1f2d235a51fb654250430398c8283a4f"
+    },
+    {
+      "path": "content/mods/nexuslib.json",
+      "sha1": "ab57f545062c882886b81536b9029c105942038f"
+    },
+    {
+      "path": "content/mods/no-chat-reports.json",
+      "sha1": "45dbd694a784f53d50b8672ab94365dd8becf967"
+    },
+    {
+      "path": "content/mods/no-mans-land.json",
+      "sha1": "ecd38af5dbc53511e391ea470c928e467bb6ef48"
+    },
+    {
+      "path": "content/mods/reeses-sodium-options.json",
+      "sha1": "3c991c53ab7d0391e5c5faae2c59c4c6c23ef155"
+    },
+    {
+      "path": "content/mods/simple-voice-chat.json",
+      "sha1": "8f2ca708052582469827110f0af083d8f60cfc74"
+    },
+    {
+      "path": "content/mods/sodium.json",
+      "sha1": "2f886df920aa4ee6b09ad1f919af70238999123e"
+    },
+    {
+      "path": "content/mods/sound-physics-remastered.json",
+      "sha1": "9b4d828ba9d06350c07e49fa8cf18963ffff928a"
+    },
+    {
+      "path": "content/mods/xaeros-minimap.json",
+      "sha1": "1b13e2f1961c715ee8498afa8bebe6319ea4cbef"
+    },
+    {
+      "path": "content/mods/xaeros-world-map.json",
+      "sha1": "603ecaa569cab21eba444970147177137de4ddcf"
+    },
+    {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
+    }
+  ]
+}
