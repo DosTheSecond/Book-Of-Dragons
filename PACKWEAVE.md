@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 64 mods (18 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 65 mods (18 dependencies), 1 shader
 
 ## Contents
 
@@ -58,6 +58,7 @@
 - [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.6.1+1.21.1-neoforge`
 - [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.6+neoforge`
 - [Relics](https://modrinth.com/project/relics-mod) `0.10.7.8`
+- [Reliquified Artifacts](https://modrinth.com/project/reliquified-artifacts) `1.0.10`
 - [Sawmill](https://www.curseforge.com/projects/964817) `sawmill-1.21-1.9.3-neoforge`
 - [ShatterLib | OctoLib](https://modrinth.com/project/shatterbyte-lib) `0.6.3.3+1.21`
 - [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`

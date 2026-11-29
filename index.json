@@ -34,7 +34,7 @@
     },
     {
       "path": "content/mods/artifacts.json",
-      "sha1": "69933a707a4e439d289aef7dad0ef144d1500ddd"
+      "sha1": "0f55899e8f4419cde5ca8d6439ccedd892e73952"
     },
     {
       "path": "content/mods/asyncparticles.json",
@@ -106,7 +106,7 @@
     },
     {
       "path": "content/mods/curios.json",
-      "sha1": "5c63344828e15bb1f9c1cbe8ce303657d6986713"
+      "sha1": "be671f7476c7389dc989fcec0ff7ef23e1df730a"
     },
     {
       "path": "content/mods/dynamic-fps.json",
@@ -278,7 +278,11 @@
     },
     {
       "path": "content/mods/relics-mod.json",
-      "sha1": "de926de0033539c074cb0652fd03db10dd83ae7c"
+      "sha1": "6a1cbb78d383d657324c20477e5600f6e9bc60c3"
+    },
+    {
+      "path": "content/mods/reliquified-artifacts.json",
+      "sha1": "c31fefc9f5425305d1be5933f47fde2a1505f4d0"
     },
     {
       "path": "content/mods/sawmill.json",
@@ -286,7 +290,7 @@
     },
     {
       "path": "content/mods/shatterbyte-lib.json",
-      "sha1": "bcce04d2a3bac1b5315ffa2ab8ce37bc4171195a"
+      "sha1": "6b7fce8e22136f2a347d465c29e80d787abd3db8"
     },
     {
       "path": "content/mods/simple-voice-chat.json",

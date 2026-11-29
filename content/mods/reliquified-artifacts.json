@@ -1,0 +1,23 @@
+{
+  "name": "Reliquified Artifacts",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "GnU07giL",
+      "slug": "reliquified-artifacts",
+      "versionId": "CWLAjuRn",
+      "versionNumber": "1.0.10",
+      "filename": "reliquified_artifacts-1.21.1-1.0.10.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/GnU07giL/versions/CWLAjuRn/reliquified_artifacts-1.21.1-1.0.10.jar",
+      "sha1": "d9714e5794ef4c19198483fdb1964279c3649299",
+      "sha512": "e2d031867c101d32d808a35669d0bb7037fa6ef9ad19530fdefc0fa7e61442853f15f3960f454adf5481eabefb414a3c0150cbc43e2eeb8eddae024ff7f86980",
+      "fileSize": 727177
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

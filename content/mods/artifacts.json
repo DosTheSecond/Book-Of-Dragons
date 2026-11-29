@@ -18,7 +18,8 @@
     }
   },
   "dependents": [
-    "GFqBpmHU"
+    "GFqBpmHU",
+    "GnU07giL"
   ],
   "clientSide": "required",
   "serverSide": "required"
