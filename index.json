@@ -105,10 +105,6 @@
       "sha1": "5c63344828e15bb1f9c1cbe8ce303657d6986713"
     },
     {
-      "path": "content/mods/declutterui.json",
-      "sha1": "0efb4616220a221861aa979eb44e348e07a995f7"
-    },
-    {
       "path": "content/mods/dynamic-fps.json",
       "sha1": "0cb4b3b3268f643b02809d189f288d75386f3c2f"
     },
@@ -161,10 +157,6 @@
       "sha1": "9ac02fa10a2febdc25028de15ae8d9952304309b"
     },
     {
-      "path": "content/mods/geckolib.json",
-      "sha1": "66c483d658078506addedc5afb2839c51a49b0c7"
-    },
-    {
       "path": "content/mods/grounded.json",
       "sha1": "10298cb17845337ba320cea4022ba0343bedb93a"
     },
@@ -195,6 +187,10 @@
     {
       "path": "content/mods/jei.json",
       "sha1": "1fee096cd262117f02cbe68b8128cde5af2f19c4"
+    },
+    {
+      "path": "content/mods/kotlin-for-forge.json",
+      "sha1": "259382ee674d611ee196fc126f4eefe18f58da98"
     },
     {
       "path": "content/mods/lambdynamiclights.json",
@@ -235,10 +231,6 @@
     {
       "path": "content/mods/mouse-tweaks.json",
       "sha1": "9f6e2f2f1f2d235a51fb654250430398c8283a4f"
-    },
-    {
-      "path": "content/mods/new-world-mod.json",
-      "sha1": "3224f58ed595555ad90877f94e1d0c70f0fed98c"
     },
     {
       "path": "content/mods/nexuslib.json",
@@ -301,10 +293,6 @@
       "sha1": "9b4d828ba9d06350c07e49fa8cf18963ffff928a"
     },
     {
-      "path": "content/mods/terrablender.json",
-      "sha1": "25286d9eb2e1efe967947220c96f13ff10d47024"
-    },
-    {
       "path": "content/mods/toucan.json",
       "sha1": "9eef931fbfeb9e581948596da970cbc7c166fb8f"
     },
@@ -335,6 +323,86 @@
     {
       "path": "content/shaders/solas-shader.json",
       "sha1": "405913f9eb95e74565b3d024b44512e848be16b1"
+    },
+    {
+      "path": "overrides/config/asyncparticles/asyncparticles-mixin.properties",
+      "sha1": "e67bf152cb4a3bfcb7d3a87e275821cd193c173b"
+    },
+    {
+      "path": "overrides/config/asyncparticles/asyncparticles.json",
+      "sha1": "4adefe8f8b78007d1af6610b5ce1332c3e95db2c"
+    },
+    {
+      "path": "overrides/config/c2me.toml",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "overrides/config/connector.json",
+      "sha1": "de7faf7cefdc6be41a7a828c2d39f15517cf58c0"
+    },
+    {
+      "path": "overrides/config/dynamic_fps.json",
+      "sha1": "5f36b2ea290645ee34d943220a14b54ee5ea5be5"
+    },
+    {
+      "path": "overrides/config/entity_model_features.json",
+      "sha1": "41b8dba9f4aa26ae3c7b511d6c5db3afcb7de5f9"
+    },
+    {
+      "path": "overrides/config/entity_texture_features.json",
+      "sha1": "5fc3d7567c74811f362b997baa24dc25c2163b6e"
+    },
+    {
+      "path": "overrides/config/ferritecore-mixin.toml",
+      "sha1": "a8af962ea8f0698377dba96a722ce21dedcde8cc"
+    },
+    {
+      "path": "overrides/config/fml.toml",
+      "sha1": "5448b202d300702f6b654b522bbd2c39743702c0"
+    },
+    {
+      "path": "overrides/config/immediatelyfast.json",
+      "sha1": "9005fdfb4eeaa64cf158b244b263aa5347d03db0"
+    },
+    {
+      "path": "overrides/config/iris-excluded.json",
+      "sha1": "20bd3420b5c911402ac289c154b56ac1dd8f84ba"
+    },
+    {
+      "path": "overrides/config/iris.properties",
+      "sha1": "4c6ff35568cf600eda2dc48db28d78714642e171"
+    },
+    {
+      "path": "overrides/config/lambdynlights.toml",
+      "sha1": "f1802304ca2baab1cf4018c25267c203846fe7c2"
+    },
+    {
+      "path": "overrides/config/lithium.properties",
+      "sha1": "38f2993a7d80d0a6a25eb6182bd6898af24a16eb"
+    },
+    {
+      "path": "overrides/config/minecraft-cursor.json",
+      "sha1": "bcd85f122377003b1b9a9f27ef271cefdfec412e"
+    },
+    {
+      "path": "overrides/config/modernfix-mixins.properties",
+      "sha1": "6d97beeed23300b6e7055ed775fc24405692fdaf"
+    },
+    {
+      "path": "overrides/config/sodium-mixins.properties",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c"
+    },
+    {
+      "path": "overrides/config/sodium-options.json",
+      "sha1": "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+    },
+    {
+      "path": "overrides/data/fabricDefaultResourcePacks.dat",
+      "sha1": "606a48f654fd0715f9611666833aeed6c030b074"
+    },
+    {
+      "path": "overrides/icon.png",
+      "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
     },
     {
       "path": "overrides/packweaver.jar",
