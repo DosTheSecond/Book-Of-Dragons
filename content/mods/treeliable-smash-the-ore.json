@@ -1,0 +1,23 @@
+{
+  "name": "Treeliable: Smash the Ore",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "cCUvSgp7",
+      "slug": "treeliable-smash-the-ore",
+      "versionId": "LqwO0tqz",
+      "versionNumber": "1.0.0",
+      "filename": "smash-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/cCUvSgp7/versions/LqwO0tqz/smash-1.0.0.jar",
+      "sha1": "fe11c58b011c60dc4339e709b4ca6fca290d7945",
+      "sha512": "96be7dfdeb72620f26e0dd878fe08ac0088e4548d720f6c863f1ab1e6e9159689a8fe8f0a62175867d7143fc628ac1c1b1f8c91293760ce0a8889a16c0f049df",
+      "fileSize": 73992
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

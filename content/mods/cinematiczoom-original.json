@@ -1,0 +1,23 @@
+{
+  "name": "CinematicZoom Original",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "p4yw0BYs",
+      "slug": "cinematiczoom-original",
+      "versionId": "dn4Icy8M",
+      "versionNumber": "1.0.0",
+      "filename": "cinematiczoom-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/p4yw0BYs/versions/dn4Icy8M/cinematiczoom-1.0.1.jar",
+      "sha1": "81eebacdccf8e72ef9afc730292b5c986e8d9ef9",
+      "sha512": "d2989262419096f30b746616367d039c12fd2b27c34167d6ce00c2b9c34d12071b51da8aa6e24cc6d310ae6b52b9cead9580d901e55f3d40457ad6d6ed6f369d",
+      "fileSize": 11115
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

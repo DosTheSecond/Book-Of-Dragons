@@ -1,0 +1,23 @@
+{
+  "name": "Where Winds Blow",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "u6keAZw8",
+      "slug": "where-winds-blow",
+      "versionId": "gAxCACfZ",
+      "versionNumber": "2.1.0",
+      "filename": "where_winds_blow-2.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/u6keAZw8/versions/gAxCACfZ/where_winds_blow-2.1.0.jar",
+      "sha1": "952e0582d8bc640630b99ca33a96b2204d7d4626",
+      "sha512": "3aa406014e470e4650f38fff857deb0e5a70638397c750973a891b6106ee87547b534168a490f572b9548868307cde4687ec747876ab5f75d689121d1877538b",
+      "fileSize": 2257734
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

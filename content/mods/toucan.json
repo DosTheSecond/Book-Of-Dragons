@@ -1,0 +1,25 @@
+{
+  "name": "toucanLib",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "dXwOQg6L",
+      "slug": "toucan",
+      "versionId": "E3VNeyP9",
+      "versionNumber": "1.0.0",
+      "filename": "toucanlib-neoforge-1.21.1-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dXwOQg6L/versions/E3VNeyP9/toucanlib-neoforge-1.21.1-1.0.0.jar",
+      "sha1": "3daba47c4160970339004574f8c54fbfdce879b4",
+      "sha512": "daa9e20fa02b55742b498af545ad66382e3408ac8405a8c82ad61f53ac98de9f652d043cb84838403ebe8af00859d8146fc06574ff41100dc5204171f06b6857",
+      "fileSize": 353643
+    }
+  },
+  "dependents": [
+    "u6keAZw8"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

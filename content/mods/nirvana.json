@@ -1,0 +1,22 @@
+{
+  "name": "Nirvana",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1278909",
+      "slug": "nirvana",
+      "versionId": "8164363",
+      "versionNumber": "Neoforge 2.0.11",
+      "filename": "nirvana-forge-2.0.11.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8164/363/nirvana-forge-2.0.11.jar",
+      "sha1": "95915c4f41ff1b7880155fe383d37b0e296be202",
+      "fileSize": 3963759
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

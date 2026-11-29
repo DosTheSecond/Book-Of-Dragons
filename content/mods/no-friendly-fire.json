@@ -1,0 +1,23 @@
+{
+  "name": "No Friendly Fire (Updated)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "A6WVEVOh",
+      "slug": "no-friendly-fire",
+      "versionId": "YzqF3pzB",
+      "versionNumber": "1.1",
+      "filename": "nofriendlyfire-1.1-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/A6WVEVOh/versions/YzqF3pzB/nofriendlyfire-1.1-neoforge-1.21.1.jar",
+      "sha1": "08140f9d049cec76a904a5062ba57a106d8b6d1c",
+      "sha512": "41544895fa1a5e0c7cb039c9dbb4d830591f494be9c3a38bdd1c2a8a0ba06e6f7a1722a3a84b8a8b01b3f532a39f02d5833fe8c993ee2de5998ac95f38017024",
+      "fileSize": 9892
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

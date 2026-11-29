@@ -1,0 +1,25 @@
+{
+  "name": "CreativeCore",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "OsZiaDHq",
+      "slug": "creativecore",
+      "versionId": "addF5vig",
+      "versionNumber": "2.13.56",
+      "filename": "CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/OsZiaDHq/versions/addF5vig/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
+      "sha1": "820f9d39efac80b25feb72639dc35e21c748fe71",
+      "sha512": "d74fd6ce38cd353ef2f67f8def10483cf2e6a63d4f7a2e2ade56e16d213102a289c78c102a9f842c0772bd2497be5ea029ff1ddff798463ae1692bcef497f263",
+      "fileSize": 1240248
+    }
+  },
+  "dependents": [
+    "fM515JnW"
+  ],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

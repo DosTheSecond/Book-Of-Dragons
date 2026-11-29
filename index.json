@@ -5,12 +5,56 @@
       "sha1": "945d928ff3545705ec1a732c0635472117c002f0"
     },
     {
+      "path": "content/mods/advancement-plaques.json",
+      "sha1": "9bd9efe1321d0c4ede0d2d7824acb621a2edc0c8"
+    },
+    {
+      "path": "content/mods/all-with-you.json",
+      "sha1": "a8fde8ed34e992ce7410ac6ed371bd313b47511a"
+    },
+    {
+      "path": "content/mods/allurement.json",
+      "sha1": "7e7f42563146f15f9c06414532c9d0cebe7f81f1"
+    },
+    {
+      "path": "content/mods/ambientsounds.json",
+      "sha1": "525db7266992cc5eb3c7fae4dd39bd2f18a225b9"
+    },
+    {
       "path": "content/mods/appleskin.json",
       "sha1": "0d7464a310020b7a0ce306927a2f66e63abf2d6b"
     },
     {
+      "path": "content/mods/architectury-api.json",
+      "sha1": "7ed446daad4c1b80978420e45e2fbc9486968010"
+    },
+    {
+      "path": "content/mods/artifacts-crafting.json",
+      "sha1": "168f20b408da645ffef8fef87c8857b86fcf8a7a"
+    },
+    {
+      "path": "content/mods/artifacts.json",
+      "sha1": "69933a707a4e439d289aef7dad0ef144d1500ddd"
+    },
+    {
+      "path": "content/mods/asyncparticles.json",
+      "sha1": "23c1d4efa82db3f29721eb8a35c24958ab5732e1"
+    },
+    {
+      "path": "content/mods/big-water.json",
+      "sha1": "3b8bf06b32635f0780950160e1107c8aed7215b4"
+    },
+    {
       "path": "content/mods/biolith.json",
       "sha1": "2d52ed63e9e07c9881a61ee356ff5ae58d3aa010"
+    },
+    {
+      "path": "content/mods/blueprint.json",
+      "sha1": "2a99af4c3750cd9aa37b4fac965abc3f8c697efd"
+    },
+    {
+      "path": "content/mods/boatload.json",
+      "sha1": "ce1ba704e4f7b73511a9d514571ab7edf4a82a24"
     },
     {
       "path": "content/mods/book-of-dragons.json",
@@ -18,7 +62,7 @@
     },
     {
       "path": "content/mods/bountiful-fares.json",
-      "sha1": "7887dc5855de945062e98b14322671a8e4e28bca"
+      "sha1": "86c7b1764fa6bb717aa9b54f2a2b36647184e0ad"
     },
     {
       "path": "content/mods/bountiful-pears.json",
@@ -29,12 +73,44 @@
       "sha1": "0e2fc96119fb4237a22643b96317b9e8344cacae"
     },
     {
+      "path": "content/mods/c2me-neoforge.json",
+      "sha1": "1ba00aec2a4c3968b64b76d55df5c3ce63898779"
+    },
+    {
+      "path": "content/mods/carry-on.json",
+      "sha1": "da52314002b10fbc97b55869ae136d522179cf9e"
+    },
+    {
+      "path": "content/mods/chat-heads.json",
+      "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
+    },
+    {
+      "path": "content/mods/cinematiczoom-original.json",
+      "sha1": "d306f3e03e2b7a12c51bbbb5882f07f12f09e98e"
+    },
+    {
+      "path": "content/mods/cloth-config.json",
+      "sha1": "d834e2cac16124061a4d093ca6dc7c89a8e7b27c"
+    },
+    {
       "path": "content/mods/connector.json",
       "sha1": "99f36488ce7363d8d1e3b548109ca8ab425feda1"
     },
     {
+      "path": "content/mods/creativecore.json",
+      "sha1": "aa9c06876d8fe3a97773cfa3dca929df06c11c32"
+    },
+    {
+      "path": "content/mods/declutterui.json",
+      "sha1": "0efb4616220a221861aa979eb44e348e07a995f7"
+    },
+    {
       "path": "content/mods/dynamic-fps.json",
       "sha1": "0cb4b3b3268f643b02809d189f288d75386f3c2f"
+    },
+    {
+      "path": "content/mods/e4mc.json",
+      "sha1": "0649c9995afbc2be1c784b3f6bfa9ff0f440f0c5"
     },
     {
       "path": "content/mods/emi.json",
@@ -51,6 +127,14 @@
     {
       "path": "content/mods/entitytexturefeatures.json",
       "sha1": "26db7c1a2ce87fbce919e0c7a5748974a0965745"
+    },
+    {
+      "path": "content/mods/etched.json",
+      "sha1": "61c049b39f45ab503754d451dbfa087b645014fd"
+    },
+    {
+      "path": "content/mods/every-compat.json",
+      "sha1": "4da7fe347dfcf629bf93b064652d41b1fb8a2979"
     },
     {
       "path": "content/mods/exposure-polaroid.json",
@@ -73,8 +157,28 @@
       "sha1": "9ac02fa10a2febdc25028de15ae8d9952304309b"
     },
     {
+      "path": "content/mods/geckolib.json",
+      "sha1": "45859db730d8f7beb16ed0e4758224c1744ef86c"
+    },
+    {
+      "path": "content/mods/grounded.json",
+      "sha1": "10298cb17845337ba320cea4022ba0343bedb93a"
+    },
+    {
+      "path": "content/mods/held-item-tooltips.json",
+      "sha1": "d9c207ae0f3220a6f63921c3ceb6cfe6d7c7a1b6"
+    },
+    {
+      "path": "content/mods/iceberg.json",
+      "sha1": "3d2c2a0fcb5a840ec7b741bb5ccc89a77544795a"
+    },
+    {
       "path": "content/mods/immediatelyfast.json",
       "sha1": "75fd9033066564b102e8076c9b7b347c0d1ee7ad"
+    },
+    {
+      "path": "content/mods/immersive-hotbar.json",
+      "sha1": "b7596e7ab72454f9a91b62ed428bec13f6439f4a"
     },
     {
       "path": "content/mods/iris.json",
@@ -93,6 +197,18 @@
       "sha1": "cec10ce7221dbac2be6a9ce0283fdb8f1c103d4f"
     },
     {
+      "path": "content/mods/lets-do-brewery-farmcharm-compat.json",
+      "sha1": "b047be2c3ab73bb4b450eeb53c7c0611baf6c0d2"
+    },
+    {
+      "path": "content/mods/lets-do-farm-charm.json",
+      "sha1": "7c04762d7029c1a98461c86aa1f3ba49045ca7a4"
+    },
+    {
+      "path": "content/mods/lets-do-foundation.json",
+      "sha1": "782e01ae0670c5e996a9b04c4c4e84294baa22f1"
+    },
+    {
       "path": "content/mods/lithium.json",
       "sha1": "51309bafcbab940efe3f2100171a6f673f901d90"
     },
@@ -101,24 +217,68 @@
       "sha1": "fb58b0741eef006a3ad14d138fbd271bdc04046c"
     },
     {
+      "path": "content/mods/minecraft-cursor.json",
+      "sha1": "0ed9169f5a4a85790293e966b0398d5e7362aef1"
+    },
+    {
+      "path": "content/mods/modernfix.json",
+      "sha1": "b736badd55516e3e9c8e26f2e9110d658f362644"
+    },
+    {
+      "path": "content/mods/moonlight.json",
+      "sha1": "7f15327cc5f51a4635869ca89baa79f35b7b967e"
+    },
+    {
       "path": "content/mods/mouse-tweaks.json",
       "sha1": "9f6e2f2f1f2d235a51fb654250430398c8283a4f"
+    },
+    {
+      "path": "content/mods/new-world-mod.json",
+      "sha1": "3224f58ed595555ad90877f94e1d0c70f0fed98c"
     },
     {
       "path": "content/mods/nexuslib.json",
       "sha1": "ab57f545062c882886b81536b9029c105942038f"
     },
     {
+      "path": "content/mods/nirvana.json",
+      "sha1": "569c9b9540d632ed6181aff3a50decd989273e58"
+    },
+    {
       "path": "content/mods/no-chat-reports.json",
       "sha1": "45dbd694a784f53d50b8672ab94365dd8becf967"
     },
     {
+      "path": "content/mods/no-friendly-fire.json",
+      "sha1": "eaceab02dbeb48fee0aeaaa4933e1673b90e5608"
+    },
+    {
       "path": "content/mods/no-mans-land.json",
-      "sha1": "ecd38af5dbc53511e391ea470c928e467bb6ef48"
+      "sha1": "4d731507a7141245609926befc036f2c8a3a013d"
+    },
+    {
+      "path": "content/mods/puzzles-lib.json",
+      "sha1": "06aad36f497af52e11295d007cb5e1c4018576ff"
+    },
+    {
+      "path": "content/mods/raised.json",
+      "sha1": "a12e8d9c9f1ad1bd44e6c09963d55bde2c8f4a97"
+    },
+    {
+      "path": "content/mods/reconnectible-chains.json",
+      "sha1": "4dc4bcdf772117a5257b234773142d40e023adce"
     },
     {
       "path": "content/mods/reeses-sodium-options.json",
       "sha1": "3c991c53ab7d0391e5c5faae2c59c4c6c23ef155"
+    },
+    {
+      "path": "content/mods/relics-mod.json",
+      "sha1": "de926de0033539c074cb0652fd03db10dd83ae7c"
+    },
+    {
+      "path": "content/mods/sawmill.json",
+      "sha1": "ecfa97d20f4d5e6e85c16df04fc4cc1843af8756"
     },
     {
       "path": "content/mods/simple-voice-chat.json",
@@ -126,11 +286,35 @@
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "2f886df920aa4ee6b09ad1f919af70238999123e"
+      "sha1": "5f8a89d9d794ce77ff3e0db75540a99bdc855e90"
     },
     {
       "path": "content/mods/sound-physics-remastered.json",
       "sha1": "9b4d828ba9d06350c07e49fa8cf18963ffff928a"
+    },
+    {
+      "path": "content/mods/terrablender.json",
+      "sha1": "25286d9eb2e1efe967947220c96f13ff10d47024"
+    },
+    {
+      "path": "content/mods/toucan.json",
+      "sha1": "9eef931fbfeb9e581948596da970cbc7c166fb8f"
+    },
+    {
+      "path": "content/mods/treeliable-smash-the-ore.json",
+      "sha1": "464f0488c3b29ab41765a50360627bda32ed6a8a"
+    },
+    {
+      "path": "content/mods/treeliable.json",
+      "sha1": "667108d2c44a490157d54f1552e9c2469b1320a0"
+    },
+    {
+      "path": "content/mods/wakes-reforged.json",
+      "sha1": "b41bccee9caa9930622aab5f9ab2edf51023e4cf"
+    },
+    {
+      "path": "content/mods/where-winds-blow.json",
+      "sha1": "ebeae137b45c441645776e92e0fd1f8e80deb638"
     },
     {
       "path": "content/mods/xaeros-minimap.json",
@@ -139,6 +323,14 @@
     {
       "path": "content/mods/xaeros-world-map.json",
       "sha1": "603ecaa569cab21eba444970147177137de4ddcf"
+    },
+    {
+      "path": "content/mods/yacl.json",
+      "sha1": "5fd02414ae11c9fc01607b95351d8e05d1e3fee1"
+    },
+    {
+      "path": "content/shaders/solas-shader.json",
+      "sha1": "405913f9eb95e74565b3d024b44512e848be16b1"
     },
     {
       "path": "overrides/packweaver.jar",

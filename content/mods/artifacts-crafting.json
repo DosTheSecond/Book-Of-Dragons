@@ -1,0 +1,23 @@
+{
+  "name": "Artifacts crafting",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "GFqBpmHU",
+      "slug": "artifacts-crafting",
+      "versionId": "Q1Uu7dRa",
+      "versionNumber": "1.1.0",
+      "filename": "artifactscrafting-1.1.0-RPG.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/GFqBpmHU/versions/Q1Uu7dRa/artifactscrafting-1.1.0-RPG.jar",
+      "sha1": "9b6d5a3bd5f75bf201065d44135d2ff3aa7710c0",
+      "sha512": "bd8e90856103ea747bac3785ed69cd505b25cd7812ff4a01fc9478c7a7dfc4b82f9722a781919b9419da4a594104a238de870b5643cf7e1e797f28ce3791eab4",
+      "fileSize": 143037
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
