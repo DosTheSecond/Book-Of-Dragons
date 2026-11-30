@@ -18,6 +18,10 @@
     }
   },
   "dependents": [],
+  "optionalDependents": [
+    "akw8BJFr",
+    "ewyjbmG4"
+  ],
   "clientSide": "required",
   "serverSide": "optional"
 }

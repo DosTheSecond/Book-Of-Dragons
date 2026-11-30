@@ -8,6 +8,12 @@
 			walnut = true
 			willow = true
 
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
+		[types.wood_type.hybrid_aquatic]
+			driftwood = true
+
 		[types.leaves_type.bountifulfares]
 			apple = true
 			flowering_apple = true
@@ -38,6 +44,23 @@
 			apple_fruit = true
 			pear_fruit = true
 
+		[types.stone_type.bountifulfares]
+			feldspar = true
+
+		[types.stone_type.caverns_and_chasms]
+			sugilite = true
+			cylindrite = true
+			cassiterite = true
+			rhyolite = true
+
+		[types.stone_type.nomansland]
+			silt = true
+			siltstone = true
+
+		[types.stone_type.hybrid_aquatic]
+			schist = true
+			chimneystone = true
+
 		[entries.wood_type.boatload]
 			large_boat = true
 			furnace_boat = true
@@ -49,3 +72,6 @@
 		[entries.wood_type.nomansland]
 			bookshelf = true
 			trimmed_planks = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true

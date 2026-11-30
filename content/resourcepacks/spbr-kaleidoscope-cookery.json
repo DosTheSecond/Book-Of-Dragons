@@ -1,0 +1,23 @@
+{
+  "name": "SPBR-Kaleidoscope Cookery",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "aKe2KpIs",
+      "slug": "spbr-kaleidoscope-cookery",
+      "versionId": "MF5vKRyL",
+      "versionNumber": "1.0",
+      "filename": "SPBR-Kaleidoscope Cookery1.1.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/aKe2KpIs/versions/MF5vKRyL/SPBR-Kaleidoscope%20Cookery1.1.0.zip",
+      "sha1": "8f08712864866364c379afbc52098c9ebd6cae90",
+      "sha512": "348461f223b72e3ded314d629a5924cffcddd4e1253f42e6322fce8f0366dbc8d776021912edc117bde7d8c14521a9a998a6572b48420d3a1bc893b6da3afebf",
+      "fileSize": 516114
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

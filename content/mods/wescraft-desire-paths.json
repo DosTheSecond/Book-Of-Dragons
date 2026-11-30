@@ -1,0 +1,23 @@
+{
+  "name": "Wescraft: Desire Paths",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "kZ5VllWJ",
+      "slug": "wescraft-desire-paths",
+      "versionId": "9tqeYp6e",
+      "versionNumber": "0.2",
+      "filename": "wescraft_desire_paths-0.2-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kZ5VllWJ/versions/9tqeYp6e/wescraft_desire_paths-0.2-neoforge-1.21.1.jar",
+      "sha1": "de6ea97da5cfe6c56c7f1cd388e76fb701f62803",
+      "sha512": "2a52cfb9915b0f402fba4625fc791a51cba2660d75aa08abfabd6480ca4a2ba6ecc96fe62f19650e55a9172d5c967b67d7ff85f27856426b913dc0eef081f032",
+      "fileSize": 53600
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

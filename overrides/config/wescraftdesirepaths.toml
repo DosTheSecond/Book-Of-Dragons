@@ -1,0 +1,4 @@
+#The delay (in ticks) between triggering when block gets eroded
+pathing_delay = 60.0
+#The chance to erode per trigger (1 in # chance)
+erosion_chance = 10.0

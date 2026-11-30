@@ -1,0 +1,22 @@
+{
+  "name": "Packing Tape",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "238659",
+      "slug": "packing-tape",
+      "versionId": "6667874",
+      "versionNumber": "PackingTape-1.21.1-0.15.6.jar",
+      "filename": "PackingTape-1.21.1-0.15.6.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/6667/874/PackingTape-1.21.1-0.15.6.jar",
+      "sha1": "441bf7b310813643662aee4dc2086b86c03e865b",
+      "fileSize": 88637
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Scarecrows' Territory",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "435965",
+      "slug": "scarecrows-territory",
+      "versionId": "8911554",
+      "versionNumber": "Scarecrows' Territory 1.1.12 for NeoForge 1.21",
+      "filename": "scarecrowsterritory-1.1.12-neoforge-mc1.21.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8911/554/scarecrowsterritory-1.1.12-neoforge-mc1.21.jar",
+      "sha1": "dad6010590cdadf21faca9f6a97d765d0d9f8343",
+      "fileSize": 278958
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
