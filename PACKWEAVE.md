@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 65 mods (18 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 69 mods (19 dependencies), 1 shader
 
 ## Contents
 
@@ -38,6 +38,10 @@
 - [Exposure](https://modrinth.com/project/exposure) `1.9.21`
 - [Exposure: Polaroid](https://modrinth.com/project/exposure-polaroid) `1.1.6`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
+- [FTB Chunks (NeoForge)](https://www.curseforge.com/projects/314906) `[NEOFORGE][1.21.1] FTB Chunks 2101.1.24`
+- [FTB Chunks x Xaero's Compat](https://www.curseforge.com/projects/1357724) `[NeoForge] FTB Chunks x Xaero's Map Compat 1.4.0+1.21.1`
+- [FTB Library (NeoForge)](https://www.curseforge.com/projects/404465) `[NEOFORGE][1.21.1] FTB Library 2101.1.40`
+- [FTB Teams (NeoForge)](https://www.curseforge.com/projects/404468) `[NEOFORGE][1.21.1] FTB Teams 2101.1.12`
 - [Grounded](https://modrinth.com/project/grounded) `1.21.1-0.2.0`
 - [Held Item Tooltips](https://modrinth.com/project/held-item-tooltips) `v21.1.0-1.21.1-NeoForge`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`

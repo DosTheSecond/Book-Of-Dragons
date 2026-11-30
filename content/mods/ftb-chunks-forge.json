@@ -1,0 +1,24 @@
+{
+  "name": "FTB Chunks (NeoForge)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "314906",
+      "slug": "ftb-chunks-forge",
+      "versionId": "9594476",
+      "versionNumber": "[NEOFORGE][1.21.1] FTB Chunks 2101.1.24",
+      "filename": "ftb-chunks-neoforge-2101.1.24.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9594/476/ftb-chunks-neoforge-2101.1.24.jar",
+      "sha1": "f0d48143cc80918cf632a4c14c3ca3e974ed0457",
+      "fileSize": 671431
+    }
+  },
+  "dependents": [
+    "1357724"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

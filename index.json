@@ -26,7 +26,7 @@
     },
     {
       "path": "content/mods/architectury-api.json",
-      "sha1": "f9fe525aeb7e613f9be1e1512806e04cbd54d350"
+      "sha1": "0548ce9f5c87d771aba80f14ae7b410c92bcdcdb"
     },
     {
       "path": "content/mods/artifacts-crafting.json",
@@ -159,6 +159,22 @@
     {
       "path": "content/mods/forgified-fabric-api.json",
       "sha1": "9ac02fa10a2febdc25028de15ae8d9952304309b"
+    },
+    {
+      "path": "content/mods/ftb-chunks-forge.json",
+      "sha1": "7a025ef8db111a14d68acd48694707fa8a3deb89"
+    },
+    {
+      "path": "content/mods/ftb-library-forge.json",
+      "sha1": "d1774ec4c4a2d0559005fe3dad8d2b75b3e104c0"
+    },
+    {
+      "path": "content/mods/ftb-teams-forge.json",
+      "sha1": "71af608697c95ea4589661dd11609e9f0c893427"
+    },
+    {
+      "path": "content/mods/ftbxaerocompat.json",
+      "sha1": "5a9e9cf6f5054fffe05b8f73070e6ca79830b34e"
     },
     {
       "path": "content/mods/grounded.json",
@@ -329,6 +345,10 @@
       "sha1": "1b13e2f1961c715ee8498afa8bebe6319ea4cbef"
     },
     {
+      "path": "content/mods/xaeros-world-map.json",
+      "sha1": "707777e26b01b7e464cc75643ad8e09e44cb2b85"
+    },
+    {
       "path": "content/mods/yacl.json",
       "sha1": "5fd02414ae11c9fc01607b95351d8e05d1e3fee1"
     },
@@ -406,7 +426,7 @@
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles-mixin.properties",
-      "sha1": "9c8825356a5beac8aeac926db4f54c920fd15bda"
+      "sha1": "e8f752caa8a8bce4f7842fc17aaed5f839772d23"
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles.json",
@@ -582,7 +602,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "c9c405e18dca5881fa277d2352f6a015f7bcf0bf"
+      "sha1": "5e3cc824b35287024b6555b6ccf3449ed1666e33"
     },
     {
       "path": "overrides/config/farm_and_charm-common.toml",
@@ -626,7 +646,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "30df0b2def0d2306dbee0fa4acd343d4aa746388"
+      "sha1": "a1e169424d6b906bb699057586c94db846dde120"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -654,6 +674,10 @@
     },
     {
       "path": "overrides/config/jei/client/default/jei-client.ini",
+      "sha1": "1cf86d58fe30df29245c6bdeaea7deb3c34869ce"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-client.ini.bak.1",
       "sha1": "1dfd2ed5e1602f66279498b2bdda033fd4e9a667"
     },
     {
@@ -818,11 +842,11 @@
     },
     {
       "path": "overrides/config/voicechat/voicechat-client.properties",
-      "sha1": "a0960ac4f76e3c4e5fd6bb829d61927acb23294a"
+      "sha1": "322712fd4a95498635c33e16d2c54f962b81db3a"
     },
     {
       "path": "overrides/config/voicechat/voicechat-server.properties",
-      "sha1": "0689d8d2187792962915e791de257327c640da36"
+      "sha1": "2570b1ed4ed70d43e874a58a4e9c2685b930e1ca"
     },
     {
       "path": "overrides/config/wakes-client.toml",
@@ -902,7 +926,7 @@
     },
     {
       "path": "overrides/icon.png",
-      "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
+      "sha1": "b1c1fa75a5f047c4564f8b26cf7fbc3114cf8283"
     },
     {
       "path": "overrides/options.txt",
@@ -915,10 +939,6 @@
     {
       "path": "overrides/xaero/minimap/New World/config.txt",
       "sha1": "f94f4469b5d7c58cb02ca40e3548b186c9f5155c"
-    },
-    {
-      "path": "overrides/xaero/minimap/New World/dim%0/waypoints.txt",
-      "sha1": "275b2e741eeca3e4cd09b9559c7501f591873a45"
     }
   ]
 }
