@@ -234,7 +234,7 @@
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "efbbe5627a021dcb9b10b11a83cd61153636eac6"
+      "sha1": "151e0154569ac93d551266eb00d7495c1a6059bb"
     },
     {
       "path": "content/mods/mouse-tweaks.json",
@@ -287,10 +287,6 @@
     {
       "path": "content/mods/sawmill.json",
       "sha1": "ecfa97d20f4d5e6e85c16df04fc4cc1843af8756"
-    },
-    {
-      "path": "content/mods/selene.json",
-      "sha1": "33004e9a41ab12e63259819f6594f49790df9f1b"
     },
     {
       "path": "content/mods/shatterbyte-lib.json",

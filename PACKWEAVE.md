@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 65 mods (19 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 65 mods (18 dependencies), 1 shader
 
 ## Contents
 
