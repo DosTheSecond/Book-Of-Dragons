@@ -18,7 +18,8 @@
     }
   },
   "dependents": [
-    "GnU07giL"
+    "GnU07giL",
+    "OCJRPujW"
   ],
   "clientSide": "required",
   "serverSide": "required"

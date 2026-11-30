@@ -106,7 +106,7 @@
     },
     {
       "path": "content/mods/curios.json",
-      "sha1": "be671f7476c7389dc989fcec0ff7ef23e1df730a"
+      "sha1": "7df4804521d498986131657f7ba7b9d4eaa4c414"
     },
     {
       "path": "content/mods/dynamic-fps.json",
@@ -234,7 +234,7 @@
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "7f15327cc5f51a4635869ca89baa79f35b7b967e"
+      "sha1": "efbbe5627a021dcb9b10b11a83cd61153636eac6"
     },
     {
       "path": "content/mods/mouse-tweaks.json",
@@ -278,7 +278,7 @@
     },
     {
       "path": "content/mods/relics-mod.json",
-      "sha1": "6a1cbb78d383d657324c20477e5600f6e9bc60c3"
+      "sha1": "6e7df8bd416cea61dc0918c1d0cb75386aa59dc8"
     },
     {
       "path": "content/mods/reliquified-artifacts.json",
@@ -289,8 +289,12 @@
       "sha1": "ecfa97d20f4d5e6e85c16df04fc4cc1843af8756"
     },
     {
+      "path": "content/mods/selene.json",
+      "sha1": "33004e9a41ab12e63259819f6594f49790df9f1b"
+    },
+    {
       "path": "content/mods/shatterbyte-lib.json",
-      "sha1": "6b7fce8e22136f2a347d465c29e80d787abd3db8"
+      "sha1": "7ba55dca90cbe2ee549da56c814462b6f2c39a6d"
     },
     {
       "path": "content/mods/simple-voice-chat.json",
