@@ -1,0 +1,28 @@
+{
+  "name": "[Let's Do] Farm & Charm",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HJetCzWo",
+      "slug": "lets-do-farm-charm",
+      "versionId": "MHwqmUI6",
+      "versionNumber": "1.1.30",
+      "filename": "letsdo-farm_and_charm-neoforge-1.1.30.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HJetCzWo/versions/MHwqmUI6/letsdo-farm_and_charm-neoforge-1.1.30.jar",
+      "sha1": "b9682783eba4ce1384b259497970e45095458056",
+      "sha512": "9d7114d0a4d4dee37de17514f3db87972a2f78d00d3c632e35547200fdbb6f835ea8e704c2046657c82e3cce128bf3660169267743f75b48dd46c4dcb0b6a347",
+      "fileSize": 2875644
+    }
+  },
+  "dependents": [
+    "qwbArkQk"
+  ],
+  "optionalDependents": [
+    "NQ7Q28qp"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

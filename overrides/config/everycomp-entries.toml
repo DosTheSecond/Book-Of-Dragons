@@ -14,6 +14,9 @@
 		[types.wood_type.hybrid_aquatic]
 			driftwood = true
 
+		[types.wood_type.vinery]
+			dark_cherry = true
+
 		[types.leaves_type.bountifulfares]
 			apple = true
 			flowering_apple = true
@@ -43,6 +46,11 @@
 			willow = true
 			apple_fruit = true
 			pear_fruit = true
+
+		[types.leaves_type.vinery]
+			grapevine = true
+			dark_cherry = true
+			apple = true
 
 		[types.stone_type.bountifulfares]
 			feldspar = true
@@ -75,3 +83,8 @@
 
 		[entries.wood_type.farmersdelight]
 			cabinet = true
+
+		[entries.stone_type.candlelight]
+			counter = true
+			kitchen_sink = true
+			stove = true

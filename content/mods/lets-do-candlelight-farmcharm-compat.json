@@ -1,0 +1,26 @@
+{
+  "name": "[Let's Do] Candlelight - Farm&Charm compat",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qwbArkQk",
+      "slug": "lets-do-candlelight-farmcharm-compat",
+      "versionId": "VBjFCOjP",
+      "versionNumber": "2.1.16",
+      "filename": "letsdo-candlelight-neoforge-2.1.16.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qwbArkQk/versions/VBjFCOjP/letsdo-candlelight-neoforge-2.1.16.jar",
+      "sha1": "1bcb7ce050a1d6a07bb8f1adcdc664113cd03f3d",
+      "sha512": "e9c8461fefddbc3cb4f95387fa8e8b9eef14360ddb79b20f0273727a86702618921a3e5e7169098b225e496836e5f6333e9f686f9ab95ee26d4b99458c40dfc2",
+      "fileSize": 2490556
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "NQ7Q28qp"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

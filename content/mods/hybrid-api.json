@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "yv9f5EAG",
       "slug": "hybrid-api",
-      "versionId": "TlIPCNXv",
-      "versionNumber": "mc1.21.1-1.2.0-neoforge",
-      "filename": "hapi-neoforge-1.21.1-1.2.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/yv9f5EAG/versions/TlIPCNXv/hapi-neoforge-1.21.1-1.2.0.jar",
-      "sha1": "019a67c180ecd3eab924cbbc7d9f089541ffdf9f",
-      "sha512": "752f0118b6866b6b2df63a32e713a3e607f984ca141bbb744765c73a6a108d2a554995cbd56acaf0d98c6c02790a28bed9f262aa84770bd9fa17a8f6ab70a946",
-      "fileSize": 696483
+      "versionId": "OtU8hJkr",
+      "versionNumber": "mc1.21.1-1.2.1-neoforge",
+      "filename": "hapi-neoforge-1.21.1-1.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/yv9f5EAG/versions/OtU8hJkr/hapi-neoforge-1.21.1-1.2.1.jar",
+      "sha1": "5a0feb24c27ad239091b471ac9039464cbefbbb8",
+      "sha512": "0ad22b66609299ccad59b46ee983af5d1e613fe142646cfcaa3b88952f179422c6a39e068007e65d692f92c5c6c392a51626f62b79ad1d92a2f8f1f160d9f167",
+      "fileSize": 725135
     }
   },
   "dependents": [

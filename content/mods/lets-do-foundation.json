@@ -1,0 +1,26 @@
+{
+  "name": "[Let's Do] Foundation",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "fUmGbGfK",
+      "slug": "lets-do-foundation",
+      "versionId": "eJNr3phb",
+      "versionNumber": "1.1.0-neoforge",
+      "filename": "letsdo-foundation-neoforge-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar",
+      "sha1": "48ee531fe6830bfb715d3de3ae64686e570cf034",
+      "sha512": "50f777b086b6dceaf01ff6c4aab7816b2a4d76ebecd639aad94548168ae3cde29ad64d34746529956eff49b094916382fdc05f7df896b1d2cda7a36d3bcc10d4",
+      "fileSize": 784047
+    }
+  },
+  "dependents": [
+    "HJetCzWo",
+    "qwbArkQk"
+  ],
+  "clientSide": "unknown",
+  "serverSide": "unknown"
+}

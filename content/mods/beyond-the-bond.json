@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1831857",
       "slug": "beyond-the-bond",
-      "versionId": "9879202",
-      "versionNumber": "Beyond the Bond Neoforge Source 0.1.3.1",
-      "filename": "Beyond-the-Bond-Neoforge-Source.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9879/202/Beyond-the-Bond-Neoforge-Source.jar",
-      "sha1": "0fd9733a70fe46c6b5e1d108c70f6d502ca8fade",
-      "fileSize": 539081
+      "versionId": "9953783",
+      "versionNumber": "beyond-the-bond-0.1.4",
+      "filename": "beyond-the-bond-0.1.4-neoforge-1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9953/783/beyond-the-bond-0.1.4-neoforge-1.21.1.jar",
+      "sha1": "35d82ab7fb8ac902ea4b0f86759b3b071fd7da2c",
+      "fileSize": 640348
     }
   },
   "dependents": [],

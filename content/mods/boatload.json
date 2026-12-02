@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "hevpK888",
       "slug": "boatload",
-      "versionId": "cizR5egt",
-      "versionNumber": "6.0.2",
-      "filename": "boatload-1.21.1-6.0.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/hevpK888/versions/cizR5egt/boatload-1.21.1-6.0.2.jar",
-      "sha1": "fffd4975bdf2b1525e93b94c823ba4ae1649fbf7",
-      "sha512": "4814dd93098919ad4b5633a3f95ab1fe00e05d31ae114208c52de0ea3c23c605fa850ec877eb6e50cc10d18b42244d1e411b4f79d3252308465bb68f5f0a95e1",
-      "fileSize": 375132
+      "versionId": "stsNnsNB",
+      "versionNumber": "6.1.1",
+      "filename": "boatload-1.21.1-6.1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hevpK888/versions/stsNnsNB/boatload-1.21.1-6.1.1.jar",
+      "sha1": "31de702312091d411618365d82037fb9d7b03cc7",
+      "sha512": "63480832e4ae489756d2169319922624dfe259e66c68795848ac9a33c67b98aa0440f3cfb88b33e1a05757636aa2fe528b8518f66343a01c9092bba9d3b59437",
+      "fileSize": 547295
     }
   },
   "dependents": [],

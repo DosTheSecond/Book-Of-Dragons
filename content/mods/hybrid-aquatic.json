@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "HH4FjUqN",
       "slug": "hybrid-aquatic",
-      "versionId": "jdOU7Pzu",
-      "versionNumber": "mc1.21.1-1.7.4-neoforge",
-      "filename": "hybrid_aquatic-neoforge-1.21.1-1.7.4.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/HH4FjUqN/versions/jdOU7Pzu/hybrid_aquatic-neoforge-1.21.1-1.7.4.jar",
-      "sha1": "9feffbffb1ce1a249b2002b5480ab9af56922aa6",
-      "sha512": "c71f952db5416b019007c71175c151c443a1724acce20e1a0ed7be9e4c88a68061b5cf18d57625414941928e5a21ac1f141ca922cc45ff627ecad9039e5f2a2b",
-      "fileSize": 7338389
+      "versionId": "pcVzvhyp",
+      "versionNumber": "mc1.21.1-1.7.5-neoforge",
+      "filename": "hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HH4FjUqN/versions/pcVzvhyp/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
+      "sha1": "30dadd743f4c7625a4bd3a96a2eddc97ee4e4d42",
+      "sha512": "f4a1df076705d13fe94ef584633ec904d3ddf4df636a6fbb758bc70c47f9fa4ec70ede94f3eebe5639552c3126befb834c51fd700c757d5a74c63f5317e6cd76",
+      "fileSize": 7388926
     }
   },
   "dependents": [],

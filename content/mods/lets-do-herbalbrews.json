@@ -1,0 +1,26 @@
+{
+  "name": "[Let's Do] HerbalBrews",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Eh11TaTm",
+      "slug": "lets-do-herbalbrews",
+      "versionId": "kGYbyn9P",
+      "versionNumber": "1.1.4",
+      "filename": "letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "sha1": "22cddc92a7bca8d9816de608355a8329566e44cb",
+      "sha512": "281bac102511bf7753371ab7ed488d6990dfb0caae0f216b931d3a05c74adfbe28330910e76d7eea0268f0a7d64997a7c0d7d9b3fc9efb43d9711487f36b4989",
+      "fileSize": 760078
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "NQ7Q28qp"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

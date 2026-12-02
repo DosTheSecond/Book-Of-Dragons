@@ -1,12 +1,17 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 85 mods (21 dependencies), 1 resource pack, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 94 mods (24 dependencies), 1 shader
 
 ## Contents
 
 - [3D Skin Layers](https://modrinth.com/project/3dskinlayers) `1.11.4`
-- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.14-neoforge-1.21`
+- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.15-neoforge-1.21`
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.8-neoforge-1.21`
+- [[Let's Do] Candlelight - Farm&Charm compat](https://modrinth.com/project/lets-do-candlelight-farmcharm-compat) `2.1.16`
+- [[Let's Do] Farm & Charm](https://modrinth.com/project/lets-do-farm-charm) `1.1.30`
+- [[Let's Do] HerbalBrews](https://modrinth.com/project/lets-do-herbalbrews) `1.1.4`
+- [[Let's Do] Vinery](https://modrinth.com/project/lets-do-vinery) `1.5.6`
+- [Accessories](https://modrinth.com/project/accessories) `1.1.0-beta.54+1.21.1`
 - [Advancement Plaques](https://modrinth.com/project/advancement-plaques) `1.6.8`
 - [All with You](https://modrinth.com/project/all-with-you) `1.3.2`
 - [Allurement](https://modrinth.com/project/allurement) `5.0.2`
@@ -16,24 +21,26 @@
 - [Artifacts](https://modrinth.com/project/artifacts) `13.2.5`
 - [Artifacts crafting](https://modrinth.com/project/artifacts-crafting) `1.1.0`
 - [AsyncParticles](https://modrinth.com/project/asyncparticles) `21.1.4.14`
-- [Beyond the Bond](https://www.curseforge.com/projects/1831857) `Beyond the Bond Neoforge Source 0.1.3.1`
+- [Beyond the Bond](https://www.curseforge.com/projects/1831857) `beyond-the-bond-0.1.4`
 - [Big Water](https://modrinth.com/project/big-water) `1.2.0-neoforge+mc1.21.1`
-- [Boatload](https://modrinth.com/project/boatload) `6.0.2`
+- [Boatload](https://modrinth.com/project/boatload) `6.1.1`
 - [Book of Dragons](https://modrinth.com/project/book-of-dragons) `1.4.2-1.21.1`
 - [Book of Dragons: Berk's Forge](https://www.curseforge.com/projects/1769733) `berksforge-1.0.0.jar`
+- [Borderless Windowed Vulkan](https://modrinth.com/project/borderless-windowed-vulkan) `1.1.4`
 - [Bountiful](https://modrinth.com/project/bountiful) `8.0.0-beta.2`
 - [Bountiful Fares](https://modrinth.com/project/bountiful-fares) `3.0.13`
 - [Bountiful Pears](https://modrinth.com/project/bountiful-pears) `1.0.1`
+- [Brewin' And Chewin'](https://modrinth.com/project/brewin-and-chewin) `4.5.0+1.21.1-neoforge`
 - [Caverns & Chasms](https://www.curseforge.com/projects/438005) `Caverns & Chasms 1.21.1 - 3.0.1`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
 - [CinematicZoom Original](https://modrinth.com/project/cinematiczoom-original) `1.0.0`
 - [Cloud Layers](https://modrinth.com/project/cloud-layers) `2.1`
-- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.3+1.21.1-neoforge`
+- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.4+1.21.1-neoforge`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
 - [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
 - [Cursors Extended](https://modrinth.com/project/minecraft-cursor) `3.11.3+1.21.1`
 - [Cut Through](https://modrinth.com/project/cut-through) `v21.1.0-1.21.1-NeoForge`
-- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.3.3-1.21.1`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.0-1.21.1`
 - [Distant Horizons SeedGen](https://modrinth.com/project/distant-horizons-seedgen) `0.9.1`
 - [Dynamic FPS](https://modrinth.com/project/dynamic-fps) `3.11.4`
 - [e4mc](https://modrinth.com/project/e4mc) `6.2.3-neoforge`
@@ -41,7 +48,7 @@
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Etched](https://modrinth.com/project/etched) `5.1.0`
 - [Every Compat (Stone Zone)](https://modrinth.com/project/stone-zone) `1.21-2.11.23`
-- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.62`
+- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.63`
 - [Exposure](https://modrinth.com/project/exposure) `1.9.21`
 - [Exposure: Polaroid](https://modrinth.com/project/exposure-polaroid) `1.1.6`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
@@ -49,9 +56,10 @@
 - [Freecam](https://modrinth.com/project/freecam) `1.3.0+mc1.21.1`
 - [Glow](https://modrinth.com/project/glows) `1.3.2`
 - [Grounded](https://modrinth.com/project/grounded) `1.21.1-0.2.0`
-- [Hands-On Delight](https://modrinth.com/project/handson-delight) `1.8.0+1.21.1-neoforge`
+- [Hands-On Delight](https://modrinth.com/project/handson-delight) `1.9.0+1.21.1-neoforge`
+- [Hands-On Let's Do](https://modrinth.com/project/handson-letsdo) `1.3.2+1.21.1-neoforge`
 - [Held Item Tooltips](https://modrinth.com/project/held-item-tooltips) `v21.1.0-1.21.1-NeoForge`
-- [Hybrid Aquatic](https://modrinth.com/project/hybrid-aquatic) `mc1.21.1-1.7.4-neoforge`
+- [Hybrid Aquatic](https://modrinth.com/project/hybrid-aquatic) `mc1.21.1-1.7.5-neoforge`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
 - [Immersive Hotbar](https://modrinth.com/project/immersive-hotbar) `1.3.0-neoforge-1.21-1.21.1`
 - [Immersive Weathering: Renewed](https://modrinth.com/project/immersive-weather-renewed) `V1.0.4-NeoForge`
@@ -59,7 +67,7 @@
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
 - [is Typing](https://modrinth.com/project/is-typing) `v1.0.0-mc1.21.1-neoforge`
 - [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
-- [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.64.0.455`
+- [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.76.1.484`
 - [Kambrik](https://modrinth.com/project/kambrik) `8.0.0-beta.2`
 - [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
 - [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.11+1.21.1`
@@ -70,19 +78,19 @@
 - [No Chat Reports](https://modrinth.com/project/no-chat-reports) `NeoForge-1.21.1-v2.9.1`
 - [No Friendly Fire (Updated)](https://modrinth.com/project/no-friendly-fire) `1.1`
 - [No Man's Delight](https://modrinth.com/project/no-mans-delight) `2.2.0`
+- [Offgrid](https://www.curseforge.com/projects/1722735)
 - [Overweight Farming](https://modrinth.com/project/overweight-farming) `1.21.1-2.2.0-forge`
 - [Packing Tape](https://www.curseforge.com/projects/238659) `PackingTape-1.21.1-0.15.6.jar`
 - [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.6.1+1.21.1-neoforge`
-- [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.6+neoforge`
+- [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.4+neoforge`
 - [Relics](https://modrinth.com/project/relics-mod) `0.12.13`
-- [Reliquified Artifacts](https://modrinth.com/project/reliquified-artifacts) `1.0.10`
+- [Reliquified Artifacts](https://modrinth.com/project/reliquified-artifacts) `1.0.13`
 - [Sawmill](https://www.curseforge.com/projects/964817) `sawmill-1.21-1.9.3-neoforge`
 - [Scarecrows' Territory](https://www.curseforge.com/projects/435965) `Scarecrows' Territory 1.1.12 for NeoForge 1.21`
 - [ShatterLib | OctoLib](https://modrinth.com/project/shatterbyte-lib) `0.6.3.3+1.21`
-- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.27`
 - [Solas Shader](https://modrinth.com/project/solas-shader) `3.9`
 - [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.2`
-- [SPBR-Kaleidoscope Cookery](https://modrinth.com/project/spbr-kaleidoscope-cookery) `1.0`
 - [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-neoforge-21.1`
 - [Tide 2](https://modrinth.com/project/tide) `2.1.1`
 - [Treeliable](https://modrinth.com/project/treeliable) `1.4.3-1.21.1-neoforge`

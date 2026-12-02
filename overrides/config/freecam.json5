@@ -15,8 +15,8 @@
 			"ids": [],
 			"patterns": []
 		},
-		"ignoreAll": true,
-		"alwaysCheck": false
+		"ignoreAll": false,
+		"alwaysCheck": true
 	},
 	"visual": {
 		"perspective": "INSIDE",
