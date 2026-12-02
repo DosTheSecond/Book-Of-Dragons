@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "bgDhVmqz",
       "slug": "nexuslib",
-      "versionId": "vD6YQ9AA",
-      "versionNumber": "1.2.1",
-      "filename": "nexuslib-neoforge-1.21.1-1.2.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/bgDhVmqz/versions/vD6YQ9AA/nexuslib-neoforge-1.21.1-1.2.1.jar",
-      "sha1": "68955d044ab5f099429eb582b8df8c9b4fc6a90d",
-      "sha512": "45d6a7a3d3cb0fbe7f6a440d8ff9cdf3371cd30c90e3b07963976df7f62941f61d92fb236b77b34aaa48474c23c6f3740aaff1c4410adecfc0b9a09a783d538e",
-      "fileSize": 159949
+      "versionId": "y8nzE8x2",
+      "versionNumber": "1.2.2",
+      "filename": "nexuslib-neoforge-1.21.1-1.2.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/bgDhVmqz/versions/y8nzE8x2/nexuslib-neoforge-1.21.1-1.2.2.jar",
+      "sha1": "75f85c9595defbf881facc087e06ca105a0f219e",
+      "sha512": "096256ead025868ea0306e2f6938564a71a9e2c8537ea8e852c5e8c03996ec2ed97f67a6478b1ace93c17a8a46a759ba622117a6953208b0831822d48dd069b3",
+      "fileSize": 180071
     }
   },
   "dependents": [

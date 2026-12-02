@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "OsZiaDHq",
       "slug": "creativecore",
-      "versionId": "addF5vig",
-      "versionNumber": "2.13.56",
-      "filename": "CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/OsZiaDHq/versions/addF5vig/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
-      "sha1": "820f9d39efac80b25feb72639dc35e21c748fe71",
-      "sha512": "d74fd6ce38cd353ef2f67f8def10483cf2e6a63d4f7a2e2ade56e16d213102a289c78c102a9f842c0772bd2497be5ea029ff1ddff798463ae1692bcef497f263",
-      "fileSize": 1240248
+      "versionId": "LjSfJJpW",
+      "versionNumber": "2.13.57",
+      "filename": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "sha1": "52d236cd4c7756544578e1a1e439f088a0d3837c",
+      "sha512": "e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1",
+      "fileSize": 1240330
     }
   },
   "dependents": [

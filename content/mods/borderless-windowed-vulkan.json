@@ -1,0 +1,23 @@
+{
+  "name": "Borderless Windowed Vulkan",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HwGFylw6",
+      "slug": "borderless-windowed-vulkan",
+      "versionId": "ldFamz0H",
+      "versionNumber": "1.1.4",
+      "filename": "BorderlessWindowedVulkan-1.21-26.3-1.1.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HwGFylw6/versions/ldFamz0H/BorderlessWindowedVulkan-1.21-26.3-1.1.4.jar",
+      "sha1": "877f9425f6331c2ba5c5ad71461c447afc78fbf7",
+      "sha512": "d53a30751237d607d98830a4d9e636677f03365ca62006483fc05e3e67536bb6a98792b946cce880ec42fb2b0266746429eaef609fe3d4314e9e139fa0eb52e3",
+      "fileSize": 38034
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

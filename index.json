@@ -5,6 +5,10 @@
       "sha1": "945d928ff3545705ec1a732c0635472117c002f0"
     },
     {
+      "path": "content/mods/accessories.json",
+      "sha1": "90082fec03ae66b517315ae8422929bf6beebbb1"
+    },
+    {
       "path": "content/mods/advancement-plaques.json",
       "sha1": "9bd9efe1321d0c4ede0d2d7824acb621a2edc0c8"
     },
@@ -46,7 +50,7 @@
     },
     {
       "path": "content/mods/beyond-the-bond.json",
-      "sha1": "7792cba24e4ea420afc1bf02077c3939f6883295"
+      "sha1": "46ea4743692d54e20ddcb6d5514e684e3504e403"
     },
     {
       "path": "content/mods/big-water.json",
@@ -71,6 +75,10 @@
     {
       "path": "content/mods/book-of-dragons.json",
       "sha1": "b59ddd919f025ae2d86204fa84322493495e9e71"
+    },
+    {
+      "path": "content/mods/borderless-windowed-vulkan.json",
+      "sha1": "f4832d0d2b444481f19dca199885a144dcaedc55"
     },
     {
       "path": "content/mods/bountiful-fares.json",
@@ -114,7 +122,7 @@
     },
     {
       "path": "content/mods/creativecore.json",
-      "sha1": "aa9c06876d8fe3a97773cfa3dca929df06c11c32"
+      "sha1": "60730b9eb70c0dd95fca52b7af37dd91e76fc449"
     },
     {
       "path": "content/mods/curios.json",
@@ -126,7 +134,7 @@
     },
     {
       "path": "content/mods/diegesis-api.json",
-      "sha1": "3e01b38de3f0e3aeac3ad9ac7c9ebd3f2dc15b44"
+      "sha1": "8a1a67cd8d2adf9a31c8357401b715a8cb7c5642"
     },
     {
       "path": "content/mods/distant-horizons-seedgen.json",
@@ -150,7 +158,7 @@
     },
     {
       "path": "content/mods/entity-model-features.json",
-      "sha1": "013fd0fddfc6b84d61dc5c9766bee2d0e34bc6ad"
+      "sha1": "8258a2279ca1e1ab2abd8663cef77bfcd6a669f3"
     },
     {
       "path": "content/mods/entityculling.json",
@@ -194,7 +202,7 @@
     },
     {
       "path": "content/mods/geckolib.json",
-      "sha1": "a50bac31d5c5724844180ca5ec5ac74b16e31bfb"
+      "sha1": "c7342deefb68169360274ddddfaba29264906d72"
     },
     {
       "path": "content/mods/glows.json",
@@ -254,7 +262,7 @@
     },
     {
       "path": "content/mods/jei.json",
-      "sha1": "c66fc845a301846977ea53c86d0f21404e63cc6e"
+      "sha1": "b7037e532288ecbe8b9e8266cd040729fd2a364c"
     },
     {
       "path": "content/mods/kambrik.json",
@@ -290,7 +298,7 @@
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "2b2d47efbb41050efc300a588137203a72986e64"
+      "sha1": "cec73b6177605d59fdadabb2989aefcedeec3b60"
     },
     {
       "path": "content/mods/mouse-tweaks.json",
@@ -298,7 +306,7 @@
     },
     {
       "path": "content/mods/nexuslib.json",
-      "sha1": "ab57f545062c882886b81536b9029c105942038f"
+      "sha1": "154fc2dc6dddd6774cdb3545bdd2c178f141c070"
     },
     {
       "path": "content/mods/nirvana.json",
@@ -325,6 +333,10 @@
       "sha1": "dce1631c2d0669f9609ce65b414e38e54d21503c"
     },
     {
+      "path": "content/mods/owo-lib.json",
+      "sha1": "1cd14a26eeb4c9b3e239f85f516604442232eaff"
+    },
+    {
       "path": "content/mods/packing-tape.json",
       "sha1": "c2e115ac0056f6bfe1977ee714609459b2295743"
     },
@@ -338,7 +350,7 @@
     },
     {
       "path": "content/mods/reeses-sodium-options.json",
-      "sha1": "3c991c53ab7d0391e5c5faae2c59c4c6c23ef155"
+      "sha1": "226b1b5f210c482cdda55e5b3e5224e3c1ba94f4"
     },
     {
       "path": "content/mods/relics-mod.json",
@@ -346,7 +358,7 @@
     },
     {
       "path": "content/mods/reliquified-artifacts.json",
-      "sha1": "c31fefc9f5425305d1be5933f47fde2a1505f4d0"
+      "sha1": "859ddee0237ac33fac45a0df6d2f7270f66d52f8"
     },
     {
       "path": "content/mods/sawmill.json",
@@ -362,11 +374,11 @@
     },
     {
       "path": "content/mods/simple-voice-chat.json",
-      "sha1": "8f2ca708052582469827110f0af083d8f60cfc74"
+      "sha1": "edc0b858315ac2bb288d3a11025341d7bfe52d1d"
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "1009fa787c13088184f4e697d20bb579cbb396d2"
+      "sha1": "149db0f456620d3e2e6209ebc8920c79b5d0bd6e"
     },
     {
       "path": "content/mods/sound-physics-remastered.json",
@@ -406,7 +418,7 @@
     },
     {
       "path": "content/mods/unionlib.json",
-      "sha1": "2e6df90bd49e2f815ed506506112cde63db61da4"
+      "sha1": "fcaa92e6d34e91cf5fb9755376b4c4d685e31bd2"
     },
     {
       "path": "content/mods/wakes-reforged.json",
@@ -422,15 +434,15 @@
     },
     {
       "path": "content/mods/yacl.json",
-      "sha1": "5fd02414ae11c9fc01607b95351d8e05d1e3fee1"
-    },
-    {
-      "path": "content/resourcepacks/spbr-kaleidoscope-cookery.json",
-      "sha1": "19e893798f8e40ae3f9a6bfafd518e5708fd017a"
+      "sha1": "7771b69619ba7e859a0b88496f730a4a7591a4bb"
     },
     {
       "path": "content/shaders/solas-shader.json",
       "sha1": "405913f9eb95e74565b3d024b44512e848be16b1"
+    },
+    {
+      "path": "overrides/MixinRuntimeAgent.jar",
+      "sha1": "ad75d127560aba533c32dc0e1de62354894686bc"
     },
     {
       "path": "overrides/config/DistantHorizons.toml",
@@ -438,7 +450,7 @@
     },
     {
       "path": "overrides/config/MouseTweaks.cfg",
-      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794"
+      "sha1": "78d73d7f33376b0aa20a89655ea7e37cf9bfe802"
     },
     {
       "path": "overrides/config/No Friendly Fire Configurations.toml",
@@ -463,6 +475,10 @@
     {
       "path": "overrides/config/NoChatReports/README.md",
       "sha1": "75d98286a0aa3e180708523c8f582a2d23e590b3"
+    },
+    {
+      "path": "overrides/config/accessories.json5",
+      "sha1": "595250e91e123de26c7542be5042ea1aea5c2392"
     },
     {
       "path": "overrides/config/advancementplaques.toml",
@@ -510,7 +526,7 @@
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles-mixin.properties",
-      "sha1": "4225029381a8dcbb32e383070ca12b78ac645c72"
+      "sha1": "92b295c36e86b113707792d4e742901130b2dbf8"
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles.json",
@@ -570,15 +586,7 @@
     },
     {
       "path": "overrides/config/c2me.toml",
-      "sha1": "524508f16d6a0a8e72b6406f42251f1c068fa54d"
-    },
-    {
-      "path": "overrides/config/carryon-client.toml",
-      "sha1": "ff6614d0d7c644a2024814ac63538e5bb3a307a0"
-    },
-    {
-      "path": "overrides/config/carryon-common.toml",
-      "sha1": "bc462a6da6c1e993d3497a688173e0a999126011"
+      "sha1": "1a4d2d9a4d376bf6bda707eb8092fb1fb6fdbfd0"
     },
     {
       "path": "overrides/config/caverns_and_chasms-client.toml",
@@ -591,10 +599,6 @@
     {
       "path": "overrides/config/chat_heads.json5",
       "sha1": "1fbe7a72d52b51ca9a8a598cf67ed28caa3ed87f"
-    },
-    {
-      "path": "overrides/config/chunky/config.json",
-      "sha1": "a8157f2e1e649b891aaccb8ec83d38c84429c82a"
     },
     {
       "path": "overrides/config/cinematiczoom-client.toml",
@@ -610,7 +614,7 @@
     },
     {
       "path": "overrides/config/clutternomore/startup.toml",
-      "sha1": "ec722cf37d8ef920bb0da04ef1c5e862a9597387"
+      "sha1": "6f1cc75481c751ee017e57d38014e0e6c98e5c39"
     },
     {
       "path": "overrides/config/connectiblechains.json",
@@ -654,7 +658,7 @@
     },
     {
       "path": "overrides/config/emi.css",
-      "sha1": "ce0fedbfa2556c8c1f1e320eb82af032ba81e8c3"
+      "sha1": "53ee1d3dcafbfb4013c1cd640129748e81c731ae"
     },
     {
       "path": "overrides/config/entity_model_features.json",
@@ -718,7 +722,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "c6ee0047e11f995456813f5bde75b4b7529c9d62"
+      "sha1": "18703b5a6526532147d164d6c39c5e1720febfac"
     },
     {
       "path": "overrides/config/farm_and_charm-common.toml",
@@ -742,7 +746,7 @@
     },
     {
       "path": "overrides/config/fml.toml",
-      "sha1": "5448b202d300702f6b654b522bbd2c39743702c0"
+      "sha1": "eca992ddb87e4dbd772cb816c0bc842d0f8f0106"
     },
     {
       "path": "overrides/config/foundation-common.toml",
@@ -750,23 +754,7 @@
     },
     {
       "path": "overrides/config/freecam.json5",
-      "sha1": "6b82025f1f943cf6a8fe92c18dba725a4f18f14b"
-    },
-    {
-      "path": "overrides/config/ftbchunks-client.snbt",
-      "sha1": "79f8d8d96c3623d721cca8a640a3a3ce9ee5d7a1"
-    },
-    {
-      "path": "overrides/config/ftbchunks-world.snbt",
-      "sha1": "6508b48ae72e34da49ee702e9ef37427058b0c34"
-    },
-    {
-      "path": "overrides/config/ftblibrary-client.snbt",
-      "sha1": "b9443bda51cbe88b07d2a045aa3cb681e1fd4c7a"
-    },
-    {
-      "path": "overrides/config/ftbteams-server.snbt",
-      "sha1": "a2faae164b7c2e348a10b4761979297c289a192e"
+      "sha1": "11d4a3def427627ab2d160afe2ef836bcb046553"
     },
     {
       "path": "overrides/config/galena_hats.json",
@@ -778,7 +766,7 @@
     },
     {
       "path": "overrides/config/handson_delight.properties",
-      "sha1": "e8266bf46afc49d58050aa4027d1d1450337d81b"
+      "sha1": "ff2855796266d88e328bc8d0fb8a4be54edaf4dc"
     },
     {
       "path": "overrides/config/helditemtooltips-client.toml",
@@ -810,7 +798,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "d2504cab8fe565d7bc09eb362fd2518a1efa4809"
+      "sha1": "27abe39c40f725e5bf1a966b290d3db6a05f12fa"
     },
     {
       "path": "overrides/config/istyping.toml",
@@ -842,14 +830,18 @@
     },
     {
       "path": "overrides/config/jei/client/default/jei-client.ini",
-      "sha1": "1dfd2ed5e1602f66279498b2bdda033fd4e9a667"
-    },
-    {
-      "path": "overrides/config/jei/client/default/jei-client.ini.bak.1",
       "sha1": "1cf86d58fe30df29245c6bdeaea7deb3c34869ce"
     },
     {
+      "path": "overrides/config/jei/client/default/jei-client.ini.bak.1",
+      "sha1": "1dfd2ed5e1602f66279498b2bdda033fd4e9a667"
+    },
+    {
       "path": "overrides/config/jei/client/default/jei-client.ini.bak.2",
+      "sha1": "1cf86d58fe30df29245c6bdeaea7deb3c34869ce"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-client.ini.bak.3",
       "sha1": "1dfd2ed5e1602f66279498b2bdda033fd4e9a667"
     },
     {
@@ -949,10 +941,6 @@
       "sha1": "bc508e1673d7643fa1a56c697d038de81361ccd0"
     },
     {
-      "path": "overrides/config/raised.json",
-      "sha1": "5610cea936fad3b0bea9acc714cb774b64eac9c9"
-    },
-    {
       "path": "overrides/config/relics.yaml",
       "sha1": "0f718226a3f08514c462959a86adb26d8032cea3"
     },
@@ -982,7 +970,7 @@
     },
     {
       "path": "overrides/config/sodium-options.json",
-      "sha1": "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+      "sha1": "d765f2ae5a5f66d8959683081dcb56142cf861fa"
     },
     {
       "path": "overrides/config/sound_physics_remastered/occlusion.properties",
@@ -1034,7 +1022,7 @@
     },
     {
       "path": "overrides/config/unionlib-client.toml",
-      "sha1": "f621757e358ae2ff8de05bb6e3c819f42875ac1f"
+      "sha1": "21daa6dce308f5570a254b678e3556df55339a6f"
     },
     {
       "path": "overrides/config/unionlib-common.toml",
@@ -1043,6 +1031,10 @@
     {
       "path": "overrides/config/unionlib-server.toml",
       "sha1": "e0a857b2dbb74e2a82f19b54a5deaa769607090c"
+    },
+    {
+      "path": "overrides/config/vkn-early-config.json",
+      "sha1": "648aaeeaa928602918e51c98ced78ec06a47bd5b"
     },
     {
       "path": "overrides/config/voicechat/category-volumes.properties",
@@ -1062,11 +1054,11 @@
     },
     {
       "path": "overrides/config/voicechat/voicechat-client.properties",
-      "sha1": "a0960ac4f76e3c4e5fd6bb829d61927acb23294a"
+      "sha1": "322712fd4a95498635c33e16d2c54f962b81db3a"
     },
     {
       "path": "overrides/config/voicechat/voicechat-server.properties",
-      "sha1": "0689d8d2187792962915e791de257327c640da36"
+      "sha1": "2570b1ed4ed70d43e874a58a4e9c2685b930e1ca"
     },
     {
       "path": "overrides/config/wakes-client.toml",
@@ -1098,11 +1090,11 @@
     },
     {
       "path": "overrides/icon.png",
-      "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
+      "sha1": "ac03d73e9174b490b820608265225aa75123b025"
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "278003df377c8e98011ea825ff333981765edaef"
+      "sha1": "7d5ba7a74be5a8d55ad2a9fb557bbf3f46323114"
     },
     {
       "path": "overrides/packweaver.jar",

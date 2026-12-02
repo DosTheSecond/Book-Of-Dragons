@@ -10,3 +10,5 @@
 # !config/somemod.toml#client.debug
 options.txt
 servers.dat
+config/clutternomore/client.toml#hold
+config/freecam.json5#visual.perspective
