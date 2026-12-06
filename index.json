@@ -21,6 +21,10 @@
       "sha1": "7e7f42563146f15f9c06414532c9d0cebe7f81f1"
     },
     {
+      "path": "content/mods/almanac.json",
+      "sha1": "11f4c2b138643793a8ad2aea2427f8acf7a3326e"
+    },
+    {
       "path": "content/mods/ambientsounds.json",
       "sha1": "525db7266992cc5eb3c7fae4dd39bd2f18a225b9"
     },
@@ -47,6 +51,14 @@
     {
       "path": "content/mods/asyncparticles.json",
       "sha1": "23c1d4efa82db3f29721eb8a35c24958ab5732e1"
+    },
+    {
+      "path": "content/mods/badoptimizations.json",
+      "sha1": "519e43f45b40a4cac8d22c00eb599727fe1a338c"
+    },
+    {
+      "path": "content/mods/balm.json",
+      "sha1": "4e465ada606d8804b1c929be786864990b06c5b8"
     },
     {
       "path": "content/mods/beyond-the-bond.json",
@@ -107,6 +119,10 @@
     {
       "path": "content/mods/chat-heads.json",
       "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
+    },
+    {
+      "path": "content/mods/chatanimation.json",
+      "sha1": "5686a734d6f986939ef1726a5815fb950b7bf763"
     },
     {
       "path": "content/mods/cinematiczoom-original.json",
@@ -313,6 +329,10 @@
       "sha1": "f5c7b953570f74b9817d6452237553f81fe5e86d"
     },
     {
+      "path": "content/mods/lmd.json",
+      "sha1": "2a790e4c03ab4a5f69ea5f14c316f3f0e96fdefa"
+    },
+    {
       "path": "content/mods/mezzconfig.json",
       "sha1": "fb58b0741eef006a3ad14d138fbd271bdc04046c"
     },
@@ -331,6 +351,10 @@
     {
       "path": "content/mods/mouse-tweaks.json",
       "sha1": "52e3ac1e64e920ae46b1f159ccd7a5bcd8a53bc2"
+    },
+    {
+      "path": "content/mods/netherportalfix.json",
+      "sha1": "93103117e627482da819721ba794dd1a346b13ab"
     },
     {
       "path": "content/mods/nexuslib.json",
@@ -378,7 +402,7 @@
     },
     {
       "path": "content/mods/reeses-sodium-options.json",
-      "sha1": "226b1b5f210c482cdda55e5b3e5224e3c1ba94f4"
+      "sha1": "8f05e305fc7272223d0f8c5cd955f4bc099bb215"
     },
     {
       "path": "content/mods/relics-mod.json",
@@ -406,7 +430,7 @@
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "149db0f456620d3e2e6209ebc8920c79b5d0bd6e"
+      "sha1": "1009fa787c13088184f4e697d20bb579cbb396d2"
     },
     {
       "path": "content/mods/sound-physics-remastered.json",
@@ -446,7 +470,7 @@
     },
     {
       "path": "content/mods/unionlib.json",
-      "sha1": "fcaa92e6d34e91cf5fb9755376b4c4d685e31bd2"
+      "sha1": "2e6df90bd49e2f815ed506506112cde63db61da4"
     },
     {
       "path": "content/mods/wakes-reforged.json",
@@ -474,7 +498,7 @@
     },
     {
       "path": "overrides/config/DistantHorizons.toml",
-      "sha1": "ac5b72e5d11153f02039bcf6a249400616599644"
+      "sha1": "d499d895b654331b5e8764ef925fc495142f66f6"
     },
     {
       "path": "overrides/config/MouseTweaks.cfg",
@@ -575,6 +599,14 @@
     {
       "path": "overrides/config/blueprint-common.toml",
       "sha1": "4732623baf36bcf3091f3fd2a75f6d989aaeda87"
+    },
+    {
+      "path": "overrides/config/boatload-client.toml",
+      "sha1": "12a5367550b3aa07f98970e964615828ef12d47f"
+    },
+    {
+      "path": "overrides/config/boatload-common.toml",
+      "sha1": "1762aa8145b3eee6507edc10d7603c8a52789cfe"
     },
     {
       "path": "overrides/config/bookofdragons-client.toml",
@@ -809,8 +841,12 @@
       "sha1": "9e074f5a1239d8100efbb7d9de2e8feb07889f3f"
     },
     {
+      "path": "overrides/config/handson_letsdo-book.properties",
+      "sha1": "45811393db2801436d62aeabaa389e50b266e89f"
+    },
+    {
       "path": "overrides/config/handson_letsdo.properties",
-      "sha1": "96aa415cb43dd1a9c5aae1165bd8bbdede4ceda1"
+      "sha1": "32452b09937162a49c2b03c01d5f833d56334b74"
     },
     {
       "path": "overrides/config/helditemtooltips-client.toml",
@@ -822,6 +858,10 @@
     },
     {
       "path": "overrides/config/hybrid_aquatic.json",
+      "sha1": "83ec13e7b8123721d2177250b6de404b50099597"
+    },
+    {
+      "path": "overrides/config/hybrid_aquatic.json-backup",
       "sha1": "7c4edd834717f6ede9c2e3d52ac77f84b4721507"
     },
     {
@@ -905,12 +945,24 @@
       "sha1": "a78ca513a5da04416aff948ed306253b15a2710a"
     },
     {
+      "path": "overrides/config/jei/client/ingredient-list-mod-sort-order.ini",
+      "sha1": "7e96f830c4215ee3cf36c0a6c42543f25a19e18d"
+    },
+    {
+      "path": "overrides/config/jei/client/ingredient-list-type-sort-order.ini",
+      "sha1": "2c73d3cff3a08807dcce81fde642ed59ac936447"
+    },
+    {
       "path": "overrides/config/jei/client/recipe-category-sort-order.ini",
-      "sha1": "bf8bd480283a97479217f67c39165eac5fd55151"
+      "sha1": "e62f36621c3c3559ae7c1c2c55d3c159277d137f"
     },
     {
       "path": "overrides/config/jei/server/world/default/jei-server.ini",
       "sha1": "e8b195526ded143c1666adfab8f11f4015c5c911"
+    },
+    {
+      "path": "overrides/config/jei/world/local/New World (12)/lookupHistory.json",
+      "sha1": "20c4201ac9382f4644692c38b330e4a60d8e22c6"
     },
     {
       "path": "overrides/config/lambdynlights.toml",
@@ -983,6 +1035,10 @@
     {
       "path": "overrides/config/nomansland-startup.toml",
       "sha1": "3cadc314a7670122172bb760631912b958c2ed01"
+    },
+    {
+      "path": "overrides/config/offgrid/common.toml",
+      "sha1": "eea3f20a6ef175449a9ae5b7c6930903d638df3a"
     },
     {
       "path": "overrides/config/packingtape-server.toml",
@@ -1158,7 +1214,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "7d5ba7a74be5a8d55ad2a9fb557bbf3f46323114"
+      "sha1": "b18a1dbe1406c6bc3dc50af665368e0288a9437b"
     },
     {
       "path": "overrides/packweaver.jar",

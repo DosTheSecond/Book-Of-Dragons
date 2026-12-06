@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 93 mods (23 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 97 mods (25 dependencies), 1 shader
 
 ## Contents
 
@@ -21,6 +21,7 @@
 - [Artifacts](https://modrinth.com/project/artifacts) `13.2.5`
 - [Artifacts crafting](https://modrinth.com/project/artifacts-crafting) `1.1.0`
 - [AsyncParticles](https://modrinth.com/project/asyncparticles) `21.1.4.14`
+- [BadOptimizations](https://modrinth.com/project/badoptimizations) `3.0.1`
 - [Beyond the Bond](https://www.curseforge.com/projects/1831857) `beyond-the-bond-0.1.4`
 - [Big Water](https://modrinth.com/project/big-water) `1.2.0-neoforge+mc1.21.1`
 - [Boatload](https://modrinth.com/project/boatload) `6.1.1`
@@ -32,6 +33,7 @@
 - [Bountiful Pears](https://modrinth.com/project/bountiful-pears) `1.0.1`
 - [Brewin' And Chewin'](https://modrinth.com/project/brewin-and-chewin) `4.5.0+1.21.1-neoforge`
 - [Caverns & Chasms](https://www.curseforge.com/projects/438005) `Caverns & Chasms 1.21.1 - 3.0.1`
+- [Chat Animation [Smooth Chat]](https://modrinth.com/project/chatanimation) `1.3.5+neoforge-1.21`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
 - [CinematicZoom Original](https://modrinth.com/project/cinematiczoom-original) `1.0.0`
 - [Cloud Layers](https://modrinth.com/project/cloud-layers) `2.1`
@@ -71,9 +73,11 @@
 - [Kambrik](https://modrinth.com/project/kambrik) `8.0.0-beta.2`
 - [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
 - [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.11+1.21.1`
+- [Let Me Despawn](https://modrinth.com/project/lmd) `1.26.11.1`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
 - [ModernFix](https://modrinth.com/project/modernfix) `5.28.0+mc1.21.1`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
+- [NetherPortalFix](https://modrinth.com/project/netherportalfix) `21.1.1+neoforge-1.21.1`
 - [Nirvana](https://www.curseforge.com/projects/1278909) `Neoforge 2.0.11`
 - [No Chat Reports](https://modrinth.com/project/no-chat-reports) `NeoForge-1.21.1-v2.9.1`
 - [No Friendly Fire (Updated)](https://modrinth.com/project/no-friendly-fire) `1.1`
