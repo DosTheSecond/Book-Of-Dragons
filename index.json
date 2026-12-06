@@ -357,6 +357,10 @@
       "sha1": "c9f276dccac82d14dd8ae3ebb1dddef1b3897beb"
     },
     {
+      "path": "content/mods/offgrid.json",
+      "sha1": "d15c8144e43fa11e6bae20665dd9b809aa0f168b"
+    },
+    {
       "path": "content/mods/overweight-farming.json",
       "sha1": "dce1631c2d0669f9609ce65b414e38e54d21503c"
     },
