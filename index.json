@@ -61,12 +61,8 @@
       "sha1": "2d52ed63e9e07c9881a61ee356ff5ae58d3aa010"
     },
     {
-      "path": "content/mods/blueprint-2.json",
-      "sha1": "d963904265fabbaa09e5d1b368f403bd48390227"
-    },
-    {
       "path": "content/mods/blueprint.json",
-      "sha1": "cc42d5b31e4f351eef588a17ef7ff4ef25feb2fd"
+      "sha1": "89390549eb1fa0462feb8c664289575faa0fd827"
     },
     {
       "path": "content/mods/boatload.json",
@@ -182,7 +178,7 @@
     },
     {
       "path": "content/mods/every-compat.json",
-      "sha1": "16f916259772e03037e6066ca2c0a66a96c83174"
+      "sha1": "0f1e39604697ef1d199f39693f9cd67e5d9f6178"
     },
     {
       "path": "content/mods/exposure-polaroid.json",

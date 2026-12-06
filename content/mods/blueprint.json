@@ -8,16 +8,17 @@
     "modrinth": {
       "id": "VsM5EDoI",
       "slug": "blueprint",
-      "versionId": "FHOjk8Ez",
-      "versionNumber": "8.2.0",
-      "filename": "blueprint-1.21.1-8.2.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/VsM5EDoI/versions/FHOjk8Ez/blueprint-1.21.1-8.2.0.jar",
-      "sha1": "b947d5faef872a3f4c856a814c994d70f2065666",
-      "sha512": "0b523c2d53a56676286ddd13adbe65b1a24f5af6040dbec6af9a38cc535b7ba2531a1879afb7a496c407683eacbfbed22701053861a5fd12271b08ac93239db4",
-      "fileSize": 1214507
+      "versionId": "V8XJpyQM",
+      "versionNumber": "8.2.1",
+      "filename": "blueprint-1.21.1-8.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VsM5EDoI/versions/V8XJpyQM/blueprint-1.21.1-8.2.1.jar",
+      "sha1": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370",
+      "sha512": "14a80ef6c6c44a9a577a07d687e851a8cc9486d19d926cbefaacd93b8a16754faa415077e960c804f7318196ec36d401e4ee39b279a63df50e1246392be19402",
+      "fileSize": 1235612
     }
   },
   "dependents": [
+    "438005",
     "A4Xrv60A",
     "eIO12l2t",
     "hevpK888"

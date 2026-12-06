@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 93 mods (24 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 93 mods (23 dependencies), 1 shader
 
 ## Contents
 
@@ -48,7 +48,7 @@
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Etched](https://modrinth.com/project/etched) `5.1.0`
 - [Every Compat (Stone Zone)](https://modrinth.com/project/stone-zone) `1.21-2.11.23`
-- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.63`
+- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.64`
 - [Exposure](https://modrinth.com/project/exposure) `1.9.21`
 - [Exposure: Polaroid](https://modrinth.com/project/exposure-polaroid) `1.1.6`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
