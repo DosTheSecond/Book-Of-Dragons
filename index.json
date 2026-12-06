@@ -578,7 +578,7 @@
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles-mixin.properties",
-      "sha1": "e6637c85fdf0f9bcc4ff3ed36df67eda9f5cd740"
+      "sha1": "93126e7e3d99e30050a10688cb62a8fcbf346112"
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles.json",
@@ -838,7 +838,7 @@
     },
     {
       "path": "overrides/config/handson_delight.properties",
-      "sha1": "9e074f5a1239d8100efbb7d9de2e8feb07889f3f"
+      "sha1": "ad12cdcd8c09cc71f3f5bdad02d5733b46554604"
     },
     {
       "path": "overrides/config/handson_letsdo-book.properties",
@@ -886,7 +886,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "8cc9fa0e5940e72fadceb82d50ab23a2037060d4"
+      "sha1": "5edb55356eb4d08863ea794d7b688dd7e9df431f"
     },
     {
       "path": "overrides/config/istyping.toml",
