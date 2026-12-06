@@ -1,6 +1,6 @@
 # Book Of Dragons
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 94 mods (24 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 93 mods (24 dependencies), 1 shader
 
 ## Contents
 
@@ -78,7 +78,6 @@
 - [No Chat Reports](https://modrinth.com/project/no-chat-reports) `NeoForge-1.21.1-v2.9.1`
 - [No Friendly Fire (Updated)](https://modrinth.com/project/no-friendly-fire) `1.1`
 - [No Man's Delight](https://modrinth.com/project/no-mans-delight) `2.2.0`
-- [Offgrid](https://www.curseforge.com/projects/1722735)
 - [Overweight Farming](https://modrinth.com/project/overweight-farming) `1.21.1-2.2.0-forge`
 - [Packing Tape](https://www.curseforge.com/projects/238659) `PackingTape-1.21.1-0.15.6.jar`
 - [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.6.1+1.21.1-neoforge`
